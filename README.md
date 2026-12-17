@@ -4,7 +4,7 @@ This project investigates whether a **System 1 decision model** ([TypeSafe](http
 
 We evaluated PII detection on **2,437 multilingual support tickets** — mostly Ukrainian and Ukrainian interleaved with English technical terms, plus Russian/surzhyk and English. To establish a strong reference baseline, we evaluated multiple open NER models (GLiNER variants, Ukrainian NER, and `perplexity-ai/PII-Tracer`), selected the best performer (**PII-Tracer**), and stacked it with hand-written regex rules and a learned gradient-boosted scorer — then compared zero-shot Jev head-to-head against that stack and a standalone regex baseline on a held-out test set.
 
-**Short answer: yes.** Zero-shot Jev reaches **98.0% macro recall** (**99.8% relaxed**, **93.3% fully clean tickets**) within a 1% non-PII token loss budget at **$0.38 per 1,000 tickets** — matching the trained `PII-Tracer + GBDT` stack on safe-ticket rate and outperforming it on relaxed recall, identifier names, dates of birth, and organisation/online IDs.
+**Short answer: yes.** Zero-shot Jev reaches **98.0% macro recall** (**99.8% relaxed**, **93.3% fully clean tickets**) within a 1% non-PII token loss budget at **$0.38 per 1,000 tickets** — matching the trained `PII-Tracer + GBDT` stack on safe-ticket rate and outperforming it on relaxed recall, identifier names, dates of birth, and organisation/online IDs. Explore the results in the **[live interactive report](https://blark5.github.io/pii-redact/src/benchmark/performance.html)** or read the full breakdown in [`RESULTS.md`](RESULTS.md).
 
 ![Macro recall vs. token loss on the held-out test split](src/benchmark/results/comparison.test.png)
 
