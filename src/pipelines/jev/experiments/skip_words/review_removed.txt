@@ -1,0 +1,50 @@
+DEV  # given name in ALL-CAPS cardholder names, e.g. 'DEV PATEL' (low)
+LAN  # Vietnamese/Chinese given name or surname in ALL-CAPS cardholder names (low)
+PAN  # Chinese surname in ALL-CAPS cardholder names, e.g. 'PAN WEI' (low)
+RAM  # given name in ALL-CAPS cardholder names, e.g. 'RAM KUMAR' (low)
+SIM  # Korean surname in ALL-CAPS cardholder names, e.g. 'SIM JUNHO' (low)
+URI  # given name in ALL-CAPS cardholder names, e.g. 'URI COHEN' (low)
+WAN  # Chinese surname in ALL-CAPS cardholder names (low)
+Best  # English surname, e.g. 'Mr Best' / 'John Best'
+Per  # Scandinavian given name, e.g. 'Per Hansen'
+apter  # surname (Apter); not a real English word form, so only ever a name/login
+mars  # handle/login/password-like word; also a given name/nickname
+Дава  # given name (Dawa, Tibetan/Buryat/Mongolian), not a common Ukr/Rus word
+Едя  # diminutive (Едя < Едуард); the verb reading (Rus. едя) is archaic
+вільне  # settlement-name homonym (с. Вільне, dozens of villages) in lowercase addresses (low)
+вільного  # settlement-name homonym (с. Вільне, dozens of villages) in lowercase addresses (low)
+вільному  # settlement-name homonym (с. Вільне, dozens of villages) in lowercase addresses (low)
+довга  # street-name homonym (вул. Нова/Поштова/Стара/Довга, ул. Почтовая/Рабочая) in lowercase addresses (low; better handled by a context rule)
+довгої  # street-name homonym (вул. Нова/Поштова/Стара/Довга, ул. Почтовая/Рабочая) in lowercase addresses (low; better handled by a context rule)
+довгу  # street-name homonym (вул. Нова/Поштова/Стара/Довга, ул. Почтовая/Рабочая) in lowercase addresses (low; better handled by a context rule)
+довгій  # street-name homonym (вул. Нова/Поштова/Стара/Довга, ул. Почтовая/Рабочая) in lowercase addresses (low; better handled by a context rule)
+едя  # diminutive (Едя < Едуард); the verb reading (Rus. едя) is archaic
+мишка  # gen./acc. of diminutive Мишко (Mykhailo); also 'mouse' (low)
+мишку  # gen./acc. of diminutive Мишко (Mykhailo); also 'mouse' (low)
+нова  # street-name homonym (вул. Нова/Поштова/Стара/Довга, ул. Почтовая/Рабочая) in lowercase addresses (low; better handled by a context rule)
+новая  # street-name homonym (вул. Нова/Поштова/Стара/Довга, ул. Почтовая/Рабочая) in lowercase addresses (low; better handled by a context rule)
+новой  # street-name homonym (вул. Нова/Поштова/Стара/Довга, ул. Почтовая/Рабочая) in lowercase addresses (low; better handled by a context rule)
+нової  # street-name homonym (вул. Нова/Поштова/Стара/Довга, ул. Почтовая/Рабочая) in lowercase addresses (low; better handled by a context rule)
+нову  # street-name homonym (вул. Нова/Поштова/Стара/Довга, ул. Почтовая/Рабочая) in lowercase addresses (low; better handled by a context rule)
+новую  # street-name homonym (вул. Нова/Поштова/Стара/Довга, ул. Почтовая/Рабочая) in lowercase addresses (low; better handled by a context rule)
+новій  # street-name homonym (вул. Нова/Поштова/Стара/Довга, ул. Почтовая/Рабочая) in lowercase addresses (low; better handled by a context rule)
+почтовая  # street-name homonym (вул. Нова/Поштова/Стара/Довга, ул. Почтовая/Рабочая) in lowercase addresses (low; better handled by a context rule)
+почтовой  # street-name homonym (вул. Нова/Поштова/Стара/Довга, ул. Почтовая/Рабочая) in lowercase addresses (low; better handled by a context rule)
+почтовую  # street-name homonym (вул. Нова/Поштова/Стара/Довга, ул. Почтовая/Рабочая) in lowercase addresses (low; better handled by a context rule)
+поштова  # street-name homonym (вул. Нова/Поштова/Стара/Довга, ул. Почтовая/Рабочая) in lowercase addresses (low; better handled by a context rule)
+поштової  # street-name homonym (вул. Нова/Поштова/Стара/Довга, ул. Почтовая/Рабочая) in lowercase addresses (low; better handled by a context rule)
+поштову  # street-name homonym (вул. Нова/Поштова/Стара/Довга, ул. Почтовая/Рабочая) in lowercase addresses (low; better handled by a context rule)
+поштовій  # street-name homonym (вул. Нова/Поштова/Стара/Довга, ул. Почтовая/Рабочая) in lowercase addresses (low; better handled by a context rule)
+прийма  # Ukrainian surname Прийма; the verb reading is colloquial/rare
+рабочая  # street-name homonym (вул. Нова/Поштова/Стара/Довга, ул. Почтовая/Рабочая) in lowercase addresses (low; better handled by a context rule)
+рабочей  # street-name homonym (вул. Нова/Поштова/Стара/Довга, ул. Почтовая/Рабочая) in lowercase addresses (low; better handled by a context rule)
+рабочую  # street-name homonym (вул. Нова/Поштова/Стара/Довга, ул. Почтовая/Рабочая) in lowercase addresses (low; better handled by a context rule)
+стара  # street-name homonym (вул. Нова/Поштова/Стара/Довга, ул. Почтовая/Рабочая) in lowercase addresses (low; better handled by a context rule)
+старая  # street-name homonym (вул. Нова/Поштова/Стара/Довга, ул. Почтовая/Рабочая) in lowercase addresses (low; better handled by a context rule)
+старой  # street-name homonym (вул. Нова/Поштова/Стара/Довга, ул. Почтовая/Рабочая) in lowercase addresses (low; better handled by a context rule)
+старої  # street-name homonym (вул. Нова/Поштова/Стара/Довга, ул. Почтовая/Рабочая) in lowercase addresses (low; better handled by a context rule)
+стару  # street-name homonym (вул. Нова/Поштова/Стара/Довга, ул. Почтовая/Рабочая) in lowercase addresses (low; better handled by a context rule)
+старую  # street-name homonym (вул. Нова/Поштова/Стара/Довга, ул. Почтовая/Рабочая) in lowercase addresses (low; better handled by a context rule)
+старій  # street-name homonym (вул. Нова/Поштова/Стара/Довга, ул. Почтовая/Рабочая) in lowercase addresses (low; better handled by a context rule)
+тая  # diminutive Тая (< Таїсія); the common reading (archaic 'та') is rare
+якові  # dative of Яків (Yakiv); no common-word use in tickets

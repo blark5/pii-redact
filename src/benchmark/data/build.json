@@ -1,0 +1,30 @@
+{
+ "dataset": {
+  "path": "data/dataset.jsonl",
+  "sha256": "928bab00deceb556f5fab17cfc61b45a81d3e81927b2bc48c059ea9ff8e972e2",
+  "tickets": 2437
+ },
+ "split": {
+  "path": "src/benchmark/split.json",
+  "sha256": "366f5dce4a224d52932a258d08054b84a09b7b833de40529d66ccd8b48b77756",
+  "seed": 20261127
+ },
+ "files": {
+  "dev.gold.jsonl": {
+   "sha256": "fda3604f6ad54e55ed9371908784579c9e4ce600f32f74aefa1bc24d75f6fbd2",
+   "tickets": 732
+  },
+  "dev.input.jsonl": {
+   "sha256": "7eb2f59c8521027e801bace84d28a34046c752e7aba033955fbe9994a7aed4b1",
+   "tickets": 732
+  },
+  "test.gold.jsonl": {
+   "sha256": "97b6ddc55f28256dc9b63d5052af4f1af1e075d6fe406175def5740d8a68c72f",
+   "tickets": 1705
+  },
+  "test.input.jsonl": {
+   "sha256": "4e2e12807c4ab02aefdb7d95d0a0f4f85909b725413d3105f0097991d48c1020",
+   "tickets": 1705
+  }
+ }
+}

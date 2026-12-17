@@ -1,0 +1,1582 @@
+{
+ "split": "dev",
+ "tickets": 732,
+ "reference": "pii-tracer",
+ "boot": 1000,
+ "runs": {
+  "pii-tracer": {
+   "scored": true,
+   "threshold": 0.0179,
+   "threshold_how": "chosen on dev (best macro recall within 1% loss)",
+   "loss_limit": 0.01,
+   "within_budget": true,
+   "headline": {
+    "recall_macro": 0.9910719420916401,
+    "recall_micro": 0.9940153659522847,
+    "recall_macro_half": 0.9932499156412196,
+    "precision": 0.8841603491844705,
+    "standalone_fpr": 0.009970858596219774,
+    "spill_fpr": 0.0027188756707589865,
+    "decoy_fpr": 0.004688824679481634,
+    "safe_tickets": 0.9301533219761499,
+    "recall/PERSON_NAME": 0.9963570127504554,
+    "recall/INFRASTRUCTURE": 0.9830628087508821,
+    "recall/EMAIL": 0.9974160206718347,
+    "recall/ORGANISATION_ID": 0.9882903981264637,
+    "recall/ONLINE_ID": 0.9918533604887984,
+    "recall/PHONE": 1.0,
+    "recall/FINANCIAL": 1.0,
+    "recall/GOVERNMENT_ID": 1.0,
+    "recall/CREDENTIAL": 1.0,
+    "recall/ADDRESS": 0.994535519125683,
+    "recall/DATE_OF_BIRTH": 0.9502762430939227
+   },
+   "ci": {
+    "recall_macro": [
+     0.9855732611430839,
+     0.995072950862242
+    ],
+    "recall_micro": [
+     0.9915470907697209,
+     0.9960974005065563
+    ],
+    "recall_macro_half": [
+     0.9880452297941552,
+     0.9969191404457869
+    ],
+    "precision": [
+     0.874294050514772,
+     0.8945565664858568
+    ],
+    "standalone_fpr": [
+     0.009010699991418738,
+     0.010936057394927073
+    ],
+    "spill_fpr": [
+     0.0024214858906637946,
+     0.003028435316842208
+    ],
+    "decoy_fpr": [
+     0.004075351462217824,
+     0.005294505599059867
+    ],
+    "safe_tickets": [
+     0.909710391822828,
+     0.948892674616695
+    ],
+    "recall/PERSON_NAME": [
+     0.9941662107865947,
+     0.9981886409617147
+    ],
+    "recall/INFRASTRUCTURE": [
+     0.9669303910694479,
+     0.9947356766852299
+    ],
+    "recall/EMAIL": [
+     0.9914772727272727,
+     1.0
+    ],
+    "recall/ORGANISATION_ID": [
+     0.9735560993975904,
+     0.9976910596603972
+    ],
+    "recall/ONLINE_ID": [
+     0.9836065573770492,
+     0.99828524289909
+    ],
+    "recall/PHONE": [
+     1.0,
+     1.0
+    ],
+    "recall/FINANCIAL": [
+     1.0,
+     1.0
+    ],
+    "recall/GOVERNMENT_ID": [
+     1.0,
+     1.0
+    ],
+    "recall/CREDENTIAL": [
+     1.0,
+     1.0
+    ],
+    "recall/ADDRESS": [
+     0.9810096347657825,
+     1.0
+    ],
+    "recall/DATE_OF_BIRTH": [
+     0.897574844833881,
+     0.9901106855968616
+    ]
+   },
+   "pauc": 0.9764814082458467,
+   "pauc_half": 0.9682438354118715,
+   "pauc_half_ci": [
+    0.959733775595608,
+    0.9754999095543995
+   ],
+   "per_type": {
+    "PERSON_NAME": {
+     "items": 8235,
+     "recall": 0.9963570127504554,
+     "ci": [
+      0.9941662107865947,
+      0.9981886409617147
+     ],
+     "strict": 0.9961141469338191,
+     "half": 0.9963570127504554,
+     "chars": 0.9977713416130775,
+     "values": 0.9960715844609341,
+     "tickets": 0.9668508287292817
+    },
+    "INFRASTRUCTURE": {
+     "items": 1417,
+     "recall": 0.9830628087508821,
+     "ci": [
+      0.9669303910694479,
+      0.9947356766852299
+     ],
+     "strict": 0.9830628087508821,
+     "half": 0.9858856739590685,
+     "chars": 0.9922543166048088,
+     "values": 0.975,
+     "tickets": 0.9758713136729222
+    },
+    "EMAIL": {
+     "items": 387,
+     "recall": 0.9974160206718347,
+     "ci": [
+      0.9914772727272727,
+      1.0
+     ],
+     "strict": 0.9974160206718347,
+     "half": 1.0,
+     "chars": 0.9991482112436116,
+     "values": 0.9957264957264957,
+     "tickets": 0.9953271028037384
+    },
+    "ORGANISATION_ID": {
+     "items": 427,
+     "recall": 0.9882903981264637,
+     "ci": [
+      0.9735560993975904,
+      0.9976910596603972
+     ],
+     "strict": 0.9859484777517564,
+     "half": 0.9882903981264637,
+     "chars": 0.9892990904226859,
+     "values": 0.9738562091503268,
+     "tickets": 0.9663865546218487
+    },
+    "ONLINE_ID": {
+     "items": 491,
+     "recall": 0.9918533604887984,
+     "ci": [
+      0.9836065573770492,
+      0.99828524289909
+     ],
+     "strict": 0.9918533604887984,
+     "half": 0.9938900203665988,
+     "chars": 0.9929097354785928,
+     "values": 0.9831223628691983,
+     "tickets": 0.9771428571428571
+    },
+    "PHONE": {
+     "items": 317,
+     "recall": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "strict": 1.0,
+     "half": 1.0,
+     "chars": 1.0,
+     "values": 1.0,
+     "tickets": 1.0
+    },
+    "FINANCIAL": {
+     "items": 257,
+     "recall": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "strict": 1.0,
+     "half": 1.0,
+     "chars": 1.0,
+     "values": 1.0,
+     "tickets": 1.0
+    },
+    "GOVERNMENT_ID": {
+     "items": 257,
+     "recall": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "strict": 1.0,
+     "half": 1.0,
+     "chars": 1.0,
+     "values": 1.0,
+     "tickets": 1.0
+    },
+    "CREDENTIAL": {
+     "items": 213,
+     "recall": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "strict": 1.0,
+     "half": 1.0,
+     "chars": 1.0,
+     "values": 1.0,
+     "tickets": 1.0
+    },
+    "ADDRESS": {
+     "items": 183,
+     "recall": 0.994535519125683,
+     "ci": [
+      0.9810096347657825,
+      1.0
+     ],
+     "strict": 0.994535519125683,
+     "half": 1.0,
+     "chars": 0.9991403026134801,
+     "values": 0.9911504424778761,
+     "tickets": 0.9893617021276596
+    },
+    "DATE_OF_BIRTH": {
+     "items": 181,
+     "recall": 0.9502762430939227,
+     "ci": [
+      0.897574844833881,
+      0.9901106855968616
+     ],
+     "strict": 0.9502762430939227,
+     "half": 0.9613259668508287,
+     "chars": 0.9620853080568721,
+     "values": 0.9401709401709402,
+     "tickets": 0.9504950495049505
+    }
+   },
+   "counts": {
+    "failed": 0,
+    "missing": 0,
+    "invalid_spans": 0,
+    "format_problems": {},
+    "tokens_nonpii": 404579,
+    "spill": 1100,
+    "standalone_decoy": 1897,
+    "standalone_other": 2137,
+    "tickets_pii": 587,
+    "tickets_safe": 546,
+    "tickets_clean": 145,
+    "tickets_clean_flagged": 84
+   },
+   "cost_per_ticket": null,
+   "latency_per_ticket": null,
+   "run_sha256": "6a36090726cfc9866feb4b2e27f3f05c81d3411de1f331b193f8de4c7e4c3536",
+   "notes": [
+    "Regex + PII-Tracer + learned scorer (train.py). Dev: cross-fitted probabilities, each ticket scored by a model that never saw it; evaluate.py picks the cutoff on these same dev tickets, so the dev numbers are slightly optimistic. Test: the final model, trained on all dev tickets.",
+    "See README.md (Caveats): cue words and header patterns favour this synthetic dataset; take its lead as an upper bound."
+   ]
+  },
+  "jev+regex": {
+   "scored": true,
+   "threshold": 0.49,
+   "threshold_how": "chosen on dev (best macro recall within 1% loss)",
+   "loss_limit": 0.01,
+   "within_budget": true,
+   "headline": {
+    "recall_macro": 0.9823384938523687,
+    "recall_micro": 0.9957945814799838,
+    "recall_macro_half": 0.9955342884096345,
+    "precision": 0.890894690845532,
+    "standalone_fpr": 0.009874462095165591,
+    "spill_fpr": 0.007504096851294803,
+    "decoy_fpr": 0.004654220807308338,
+    "safe_tickets": 0.9505962521294719,
+    "recall/PERSON_NAME": 0.9998785670916819,
+    "recall/INFRASTRUCTURE": 0.9971771347918137,
+    "recall/EMAIL": 1.0,
+    "recall/ORGANISATION_ID": 0.9648711943793911,
+    "recall/ONLINE_ID": 1.0,
+    "recall/PHONE": 0.9936908517350158,
+    "recall/FINANCIAL": 1.0,
+    "recall/GOVERNMENT_ID": 0.9649805447470817,
+    "recall/CREDENTIAL": 1.0,
+    "recall/ADDRESS": 0.8961748633879781,
+    "recall/DATE_OF_BIRTH": 0.988950276243094
+   },
+   "ci": {
+    "recall_macro": [
+     0.9732915029252187,
+     0.9891432297436944
+    ],
+    "recall_micro": [
+     0.9932553710932627,
+     0.9975773085510763
+    ],
+    "recall_macro_half": [
+     0.9895844549345708,
+     0.9994664304555739
+    ],
+    "precision": [
+     0.8815415600387119,
+     0.9009476945915394
+    ],
+    "standalone_fpr": [
+     0.008940660980297221,
+     0.01075999402378049
+    ],
+    "spill_fpr": [
+     0.006872439844420925,
+     0.008112130978950015
+    ],
+    "decoy_fpr": [
+     0.003944042915794003,
+     0.0053914984200298145
+    ],
+    "safe_tickets": [
+     0.9318568994889267,
+     0.9659284497444633
+    ],
+    "recall/PERSON_NAME": [
+     0.9996234373402466,
+     1.0
+    ],
+    "recall/INFRASTRUCTURE": [
+     0.9941150052835506,
+     0.9993257365134832
+    ],
+    "recall/EMAIL": [
+     1.0,
+     1.0
+    ],
+    "recall/ORGANISATION_ID": [
+     0.9054049811396856,
+     1.0
+    ],
+    "recall/ONLINE_ID": [
+     1.0,
+     1.0
+    ],
+    "recall/PHONE": [
+     0.9836038521884976,
+     1.0
+    ],
+    "recall/FINANCIAL": [
+     1.0,
+     1.0
+    ],
+    "recall/GOVERNMENT_ID": [
+     0.9137931034482759,
+     1.0
+    ],
+    "recall/CREDENTIAL": [
+     1.0,
+     1.0
+    ],
+    "recall/ADDRESS": [
+     0.8417572598659717,
+     0.9408939437844103
+    ],
+    "recall/DATE_OF_BIRTH": [
+     0.9625,
+     1.0
+    ]
+   },
+   "pauc": 0.9203402086357948,
+   "pauc_half": 0.8932253755059948,
+   "pauc_half_ci": [
+    0.8703995318208211,
+    0.9154666510522536
+   ],
+   "per_type": {
+    "PERSON_NAME": {
+     "items": 8235,
+     "recall": 0.9998785670916819,
+     "ci": [
+      0.9996234373402466,
+      1.0
+     ],
+     "strict": 0.9895567698846387,
+     "half": 0.9998785670916819,
+     "chars": 0.9991065730695596,
+     "values": 0.9997817546922741,
+     "tickets": 0.998158379373849
+    },
+    "INFRASTRUCTURE": {
+     "items": 1417,
+     "recall": 0.9971771347918137,
+     "ci": [
+      0.9941150052835506,
+      0.9993257365134832
+     ],
+     "strict": 0.9971771347918137,
+     "half": 0.9971771347918137,
+     "chars": 0.9981926738744554,
+     "values": 0.9916666666666667,
+     "tickets": 0.9892761394101877
+    },
+    "EMAIL": {
+     "items": 387,
+     "recall": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "strict": 1.0,
+     "half": 1.0,
+     "chars": 1.0,
+     "values": 1.0,
+     "tickets": 1.0
+    },
+    "ORGANISATION_ID": {
+     "items": 427,
+     "recall": 0.9648711943793911,
+     "ci": [
+      0.9054049811396856,
+      1.0
+     ],
+     "strict": 0.9648711943793911,
+     "half": 0.9648711943793911,
+     "chars": 0.9668271803103263,
+     "values": 0.954248366013072,
+     "tickets": 0.9747899159663865
+    },
+    "ONLINE_ID": {
+     "items": 491,
+     "recall": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "strict": 1.0,
+     "half": 1.0,
+     "chars": 1.0,
+     "values": 1.0,
+     "tickets": 1.0
+    },
+    "PHONE": {
+     "items": 317,
+     "recall": 0.9936908517350158,
+     "ci": [
+      0.9836038521884976,
+      1.0
+     ],
+     "strict": 0.9779179810725552,
+     "half": 1.0,
+     "chars": 0.9961852861035423,
+     "values": 0.9899497487437185,
+     "tickets": 0.9891304347826086
+    },
+    "FINANCIAL": {
+     "items": 257,
+     "recall": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "strict": 1.0,
+     "half": 1.0,
+     "chars": 1.0,
+     "values": 1.0,
+     "tickets": 1.0
+    },
+    "GOVERNMENT_ID": {
+     "items": 257,
+     "recall": 0.9649805447470817,
+     "ci": [
+      0.9137931034482759,
+      1.0
+     ],
+     "strict": 0.9649805447470817,
+     "half": 1.0,
+     "chars": 0.9892387405340773,
+     "values": 0.9765625,
+     "tickets": 0.9732142857142857
+    },
+    "CREDENTIAL": {
+     "items": 213,
+     "recall": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "strict": 1.0,
+     "half": 1.0,
+     "chars": 1.0,
+     "values": 1.0,
+     "tickets": 1.0
+    },
+    "ADDRESS": {
+     "items": 183,
+     "recall": 0.8961748633879781,
+     "ci": [
+      0.8417572598659717,
+      0.9408939437844103
+     ],
+     "strict": 0.7540983606557377,
+     "half": 1.0,
+     "chars": 0.9771320495185695,
+     "values": 0.8584070796460177,
+     "tickets": 0.8297872340425532
+    },
+    "DATE_OF_BIRTH": {
+     "items": 181,
+     "recall": 0.988950276243094,
+     "ci": [
+      0.9625,
+      1.0
+     ],
+     "strict": 0.8011049723756906,
+     "half": 0.988950276243094,
+     "chars": 0.9686018957345972,
+     "values": 0.9829059829059829,
+     "tickets": 0.9900990099009901
+    }
+   },
+   "counts": {
+    "failed": 0,
+    "missing": 0,
+    "invalid_spans": 0,
+    "format_problems": {},
+    "tokens_nonpii": 404579,
+    "spill": 3036,
+    "standalone_decoy": 1883,
+    "standalone_other": 2112,
+    "tickets_pii": 587,
+    "tickets_safe": 558,
+    "tickets_clean": 145,
+    "tickets_clean_flagged": 93
+   },
+   "cost_per_ticket": 0.0003589626386885248,
+   "latency_per_ticket": 0.006831967213114695,
+   "run_sha256": "79f47d9a070c3ae68aadfe4dc20bf629fbacb9a0571a820356e2813431957ae2",
+   "notes": [
+    "Jev + regex, run \"jev+regex\" (a control, not the chosen system): the Jev spans of final/ unchanged, plus the regex hard hits (score 1.0); soft hits dropped. Jev spans take the type of a regex hit they overlap, else PERSON_NAME. Same answers and cache as final/, so on tickets it has run this asks nothing. cost_usd as final/'s (regex costs ~4 ms of CPU)."
+   ]
+  },
+  "jev": {
+   "scored": true,
+   "threshold": 0.48,
+   "threshold_how": "chosen on dev (best macro recall within 1% loss)",
+   "loss_limit": 0.01,
+   "within_budget": true,
+   "headline": {
+    "recall_macro": 0.9808582774360916,
+    "recall_micro": 0.9952284674484432,
+    "recall_macro_half": 0.9946386702818395,
+    "precision": 0.8914235336253685,
+    "standalone_fpr": 0.009740990016782879,
+    "spill_fpr": 0.0073014170285654965,
+    "decoy_fpr": 0.004263691392781138,
+    "safe_tickets": 0.9420783645655877,
+    "recall/PERSON_NAME": 0.9997571341833636,
+    "recall/INFRASTRUCTURE": 0.9971771347918137,
+    "recall/EMAIL": 0.9948320413436692,
+    "recall/ORGANISATION_ID": 0.9601873536299765,
+    "recall/ONLINE_ID": 1.0,
+    "recall/PHONE": 0.9873817034700315,
+    "recall/FINANCIAL": 1.0,
+    "recall/GOVERNMENT_ID": 0.9649805447470817,
+    "recall/CREDENTIAL": 1.0,
+    "recall/ADDRESS": 0.8961748633879781,
+    "recall/DATE_OF_BIRTH": 0.988950276243094
+   },
+   "ci": {
+    "recall_macro": [
+     0.9722988421524126,
+     0.98771727601796
+    ],
+    "recall_micro": [
+     0.9925359699080205,
+     0.997130982857647
+    ],
+    "recall_macro_half": [
+     0.9889002411264596,
+     0.9988361186479022
+    ],
+    "precision": [
+     0.8816031141374396,
+     0.9017539750848665
+    ],
+    "standalone_fpr": [
+     0.008804434686302844,
+     0.010632693644919654
+    ],
+    "spill_fpr": [
+     0.006675615436529253,
+     0.007923968706759238
+    ],
+    "decoy_fpr": [
+     0.0035720031064916894,
+     0.004982966109864402
+    ],
+    "safe_tickets": [
+     0.919931856899489,
+     0.959114139693356
+    ],
+    "recall/PERSON_NAME": [
+     0.9993905483408874,
+     1.0
+    ],
+    "recall/INFRASTRUCTURE": [
+     0.9941150052835506,
+     0.9993257365134832
+    ],
+    "recall/EMAIL": [
+     0.9808153477218226,
+     1.0
+    ],
+    "recall/ORGANISATION_ID": [
+     0.902866106630247,
+     0.9977018025078369
+    ],
+    "recall/ONLINE_ID": [
+     1.0,
+     1.0
+    ],
+    "recall/PHONE": [
+     0.9732419025386636,
+     0.9970588235294118
+    ],
+    "recall/FINANCIAL": [
+     1.0,
+     1.0
+    ],
+    "recall/GOVERNMENT_ID": [
+     0.9137931034482759,
+     1.0
+    ],
+    "recall/CREDENTIAL": [
+     1.0,
+     1.0
+    ],
+    "recall/ADDRESS": [
+     0.8417572598659717,
+     0.9408939437844103
+    ],
+    "recall/DATE_OF_BIRTH": [
+     0.9625,
+     1.0
+    ]
+   },
+   "pauc": 0.9372596991240579,
+   "pauc_half": 0.9319933682397241,
+   "pauc_half_ci": [
+    0.9111289871192888,
+    0.9506810771796184
+   ],
+   "per_type": {
+    "PERSON_NAME": {
+     "items": 8235,
+     "recall": 0.9997571341833636,
+     "ci": [
+      0.9993905483408874,
+      1.0
+     ],
+     "strict": 0.9786278081360048,
+     "half": 0.9998785670916819,
+     "chars": 0.9974571695056699,
+     "values": 0.9995635093845482,
+     "tickets": 0.996316758747698
+    },
+    "INFRASTRUCTURE": {
+     "items": 1417,
+     "recall": 0.9971771347918137,
+     "ci": [
+      0.9941150052835506,
+      0.9993257365134832
+     ],
+     "strict": 0.9971771347918137,
+     "half": 0.9971771347918137,
+     "chars": 0.9981926738744554,
+     "values": 0.9916666666666667,
+     "tickets": 0.9892761394101877
+    },
+    "EMAIL": {
+     "items": 387,
+     "recall": 0.9948320413436692,
+     "ci": [
+      0.9808153477218226,
+      1.0
+     ],
+     "strict": 0.9948320413436692,
+     "half": 0.9948320413436692,
+     "chars": 0.9953760038938915,
+     "values": 0.9957264957264957,
+     "tickets": 0.9953271028037384
+    },
+    "ORGANISATION_ID": {
+     "items": 427,
+     "recall": 0.9601873536299765,
+     "ci": [
+      0.902866106630247,
+      0.9977018025078369
+     ],
+     "strict": 0.9601873536299765,
+     "half": 0.9601873536299765,
+     "chars": 0.9630818619582665,
+     "values": 0.954248366013072,
+     "tickets": 0.9663865546218487
+    },
+    "ONLINE_ID": {
+     "items": 491,
+     "recall": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "strict": 1.0,
+     "half": 1.0,
+     "chars": 1.0,
+     "values": 1.0,
+     "tickets": 1.0
+    },
+    "PHONE": {
+     "items": 317,
+     "recall": 0.9873817034700315,
+     "ci": [
+      0.9732419025386636,
+      0.9970588235294118
+     ],
+     "strict": 0.9652996845425867,
+     "half": 1.0,
+     "chars": 0.9929155313351499,
+     "values": 0.9798994974874372,
+     "tickets": 0.9782608695652174
+    },
+    "FINANCIAL": {
+     "items": 257,
+     "recall": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "strict": 0.9610894941634242,
+     "half": 1.0,
+     "chars": 0.998371335504886,
+     "values": 1.0,
+     "tickets": 1.0
+    },
+    "GOVERNMENT_ID": {
+     "items": 257,
+     "recall": 0.9649805447470817,
+     "ci": [
+      0.9137931034482759,
+      1.0
+     ],
+     "strict": 0.9610894941634242,
+     "half": 1.0,
+     "chars": 0.9884416102032683,
+     "values": 0.9765625,
+     "tickets": 0.9732142857142857
+    },
+    "CREDENTIAL": {
+     "items": 213,
+     "recall": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "strict": 1.0,
+     "half": 1.0,
+     "chars": 1.0,
+     "values": 1.0,
+     "tickets": 1.0
+    },
+    "ADDRESS": {
+     "items": 183,
+     "recall": 0.8961748633879781,
+     "ci": [
+      0.8417572598659717,
+      0.9408939437844103
+     ],
+     "strict": 0.7704918032786885,
+     "half": 1.0,
+     "chars": 0.9783356258596974,
+     "values": 0.8584070796460177,
+     "tickets": 0.8297872340425532
+    },
+    "DATE_OF_BIRTH": {
+     "items": 181,
+     "recall": 0.988950276243094,
+     "ci": [
+      0.9625,
+      1.0
+     ],
+     "strict": 0.8011049723756906,
+     "half": 0.988950276243094,
+     "chars": 0.9686018957345972,
+     "values": 0.9829059829059829,
+     "tickets": 0.9900990099009901
+    }
+   },
+   "counts": {
+    "failed": 0,
+    "missing": 0,
+    "invalid_spans": 0,
+    "format_problems": {},
+    "tokens_nonpii": 404579,
+    "spill": 2954,
+    "standalone_decoy": 1725,
+    "standalone_other": 2216,
+    "tickets_pii": 587,
+    "tickets_safe": 553,
+    "tickets_clean": 145,
+    "tickets_clean_flagged": 92
+   },
+   "cost_per_ticket": 0.0003855502332240447,
+   "latency_per_ticket": 0.1062144808743171,
+   "run_sha256": "580f3a3719af0c676c81e6c764849f625413cabed2ee278b87d3e7a7563e7a61",
+   "notes": [
+    "The chosen Jev system, run \"jev\" (design variant V0S, no regex): one Noul per distinct word value of the ticket, with no context and a short wording, asked over the ticket and redaction policy v2 (design.py). Words on skip_words.txt (59k forms written from general language knowledge, not from the data, then reviewed adversarially; exact match) are never asked. Every chunk takes its value's P(yes) as its score. No regex: on dev, regex v1 hard hits on top of Jev changed macro recall by -0.04 [-0.55, +0.33] points. Every span is typed PERSON_NAME: Jev was asked \"PII or not\", not which kind, and the type doesn't enter recall or FPR. cost_usd is what the ticket's request costs: real tokens when asked; for answers reused from the cache, the request's character estimate times V0S's measured real/estimated token ratio."
+   ]
+  },
+  "regex": {
+   "scored": true,
+   "threshold": 0.5,
+   "threshold_how": "chosen on dev (best macro recall within 1% loss)",
+   "loss_limit": 0.01,
+   "within_budget": true,
+   "headline": {
+    "recall_macro": 0.5782716967593511,
+    "recall_micro": 0.32147189648200564,
+    "recall_macro_half": 0.6358529740127594,
+    "precision": 0.952565732253964,
+    "standalone_fpr": 0.0017524389550619287,
+    "spill_fpr": 0.0005635487753936809,
+    "decoy_fpr": 0.0016881746210258071,
+    "safe_tickets": 0.030664395229982964,
+    "recall/PERSON_NAME": 0.13649058894960533,
+    "recall/INFRASTRUCTURE": 0.8588567395906845,
+    "recall/EMAIL": 0.9509043927648578,
+    "recall/ORGANISATION_ID": 0.41451990632318503,
+    "recall/ONLINE_ID": 0.2525458248472505,
+    "recall/PHONE": 0.9968454258675079,
+    "recall/FINANCIAL": 0.9416342412451362,
+    "recall/GOVERNMENT_ID": 0.6964980544747081,
+    "recall/CREDENTIAL": 0.8309859154929577,
+    "recall/ADDRESS": 0.00546448087431694,
+    "recall/DATE_OF_BIRTH": 0.27624309392265195
+   },
+   "ci": {
+    "recall_macro": [
+     0.5586245668209646,
+     0.5958721317786259
+    ],
+    "recall_micro": [
+     0.3097082523441309,
+     0.3334992398830863
+    ],
+    "recall_macro_half": [
+     0.6142964093687396,
+     0.6556952769015247
+    ],
+    "precision": [
+     0.943006554494384,
+     0.9622151529825672
+    ],
+    "standalone_fpr": [
+     0.001386596474606829,
+     0.0021302056407984014
+    ],
+    "spill_fpr": [
+     0.0004483662919384469,
+     0.0006885861641058243
+    ],
+    "decoy_fpr": [
+     0.0013307233946719052,
+     0.0020489575189515394
+    ],
+    "safe_tickets": [
+     0.017035775127768313,
+     0.044293015332197615
+    ],
+    "recall/PERSON_NAME": [
+     0.13029012324624237,
+     0.1424404829267122
+    ],
+    "recall/INFRASTRUCTURE": [
+     0.8133033845326997,
+     0.8965785218937679
+    ],
+    "recall/EMAIL": [
+     0.9220004554515571,
+     0.9744326254876127
+    ],
+    "recall/ORGANISATION_ID": [
+     0.3208357126816593,
+     0.5135408442150015
+    ],
+    "recall/ONLINE_ID": [
+     0.18390745226560273,
+     0.3204514833527659
+    ],
+    "recall/PHONE": [
+     0.9896166549713262,
+     1.0
+    ],
+    "recall/FINANCIAL": [
+     0.8715953307392996,
+     0.9930902574933717
+    ],
+    "recall/GOVERNMENT_ID": [
+     0.5972417301128905,
+     0.7932334792677898
+    ],
+    "recall/CREDENTIAL": [
+     0.7677448657187994,
+     0.8941877821464977
+    ],
+    "recall/ADDRESS": [
+     0.0,
+     0.017759499536607964
+    ],
+    "recall/DATE_OF_BIRTH": [
+     0.201875,
+     0.3636495007882291
+    ]
+   },
+   "pauc": 0.5535089401475966,
+   "pauc_half": 0.5770753732881639,
+   "pauc_half_ci": [
+    0.5541299910247651,
+    0.5990309572052703
+   ],
+   "per_type": {
+    "PERSON_NAME": {
+     "items": 8235,
+     "recall": 0.13649058894960533,
+     "ci": [
+      0.13029012324624237,
+      0.1424404829267122
+     ],
+     "strict": 0.13649058894960533,
+     "half": 0.21250758955676988,
+     "chars": 0.21100584163762212,
+     "values": 0.05499781754692274,
+     "tickets": 0.0
+    },
+    "INFRASTRUCTURE": {
+     "items": 1417,
+     "recall": 0.8588567395906845,
+     "ci": [
+      0.8133033845326997,
+      0.8965785218937679
+     ],
+     "strict": 0.8588567395906845,
+     "half": 0.8588567395906845,
+     "chars": 0.8252057447151848,
+     "values": 0.8875,
+     "tickets": 0.871313672922252
+    },
+    "EMAIL": {
+     "items": 387,
+     "recall": 0.9509043927648578,
+     "ci": [
+      0.9220004554515571,
+      0.9744326254876127
+     ],
+     "strict": 0.9509043927648578,
+     "half": 0.9509043927648578,
+     "chars": 0.9473107812119738,
+     "values": 0.9316239316239316,
+     "tickets": 0.9252336448598131
+    },
+    "ORGANISATION_ID": {
+     "items": 427,
+     "recall": 0.41451990632318503,
+     "ci": [
+      0.3208357126816593,
+      0.5135408442150015
+     ],
+     "strict": 0.41451990632318503,
+     "half": 0.41451990632318503,
+     "chars": 0.37881219903691815,
+     "values": 0.39869281045751637,
+     "tickets": 0.37815126050420167
+    },
+    "ONLINE_ID": {
+     "items": 491,
+     "recall": 0.2525458248472505,
+     "ci": [
+      0.18390745226560273,
+      0.3204514833527659
+     ],
+     "strict": 0.2525458248472505,
+     "half": 0.2525458248472505,
+     "chars": 0.20766293973275157,
+     "values": 0.25316455696202533,
+     "tickets": 0.19428571428571428
+    },
+    "PHONE": {
+     "items": 317,
+     "recall": 0.9968454258675079,
+     "ci": [
+      0.9896166549713262,
+      1.0
+     ],
+     "strict": 0.9337539432176656,
+     "half": 0.9968454258675079,
+     "chars": 0.989100817438692,
+     "values": 0.9949748743718593,
+     "tickets": 0.9945652173913043
+    },
+    "FINANCIAL": {
+     "items": 257,
+     "recall": 0.9416342412451362,
+     "ci": [
+      0.8715953307392996,
+      0.9930902574933717
+     ],
+     "strict": 0.9416342412451362,
+     "half": 0.9416342412451362,
+     "chars": 0.9291530944625407,
+     "values": 0.9629629629629629,
+     "tickets": 0.9661016949152542
+    },
+    "GOVERNMENT_ID": {
+     "items": 257,
+     "recall": 0.6964980544747081,
+     "ci": [
+      0.5972417301128905,
+      0.7932334792677898
+     ],
+     "strict": 0.6964980544747081,
+     "half": 0.6964980544747081,
+     "chars": 0.7273814268632921,
+     "values": 0.71875,
+     "tickets": 0.6785714285714286
+    },
+    "CREDENTIAL": {
+     "items": 213,
+     "recall": 0.8309859154929577,
+     "ci": [
+      0.7677448657187994,
+      0.8941877821464977
+     ],
+     "strict": 0.8309859154929577,
+     "half": 0.8309859154929577,
+     "chars": 0.8875847047434656,
+     "values": 0.8231292517006803,
+     "tickets": 0.8088235294117647
+    },
+    "ADDRESS": {
+     "items": 183,
+     "recall": 0.00546448087431694,
+     "ci": [
+      0.0,
+      0.017759499536607964
+     ],
+     "strict": 0.00546448087431694,
+     "half": 0.5628415300546448,
+     "chars": 0.4324277854195323,
+     "values": 0.008849557522123894,
+     "tickets": 0.0
+    },
+    "DATE_OF_BIRTH": {
+     "items": 181,
+     "recall": 0.27624309392265195,
+     "ci": [
+      0.201875,
+      0.3636495007882291
+     ],
+     "strict": 0.27624309392265195,
+     "half": 0.27624309392265195,
+     "chars": 0.22274881516587677,
+     "values": 0.3333333333333333,
+     "tickets": 0.32673267326732675
+    }
+   },
+   "counts": {
+    "failed": 0,
+    "missing": 0,
+    "invalid_spans": 0,
+    "format_problems": {},
+    "tokens_nonpii": 404579,
+    "spill": 228,
+    "standalone_decoy": 683,
+    "standalone_other": 26,
+    "tickets_pii": 587,
+    "tickets_safe": 18,
+    "tickets_clean": 145,
+    "tickets_clean_flagged": 29
+   },
+   "cost_per_ticket": null,
+   "latency_per_ticket": 0.0036517759562841546,
+   "run_sha256": "e95bcda6be75bb3eaf8bdf15b0bbf8467429cff0363c7c812c0bdd3a26952613",
+   "notes": [
+    "Regex alone, for reference: how much each model adds on top of it."
+   ]
+  }
+ },
+ "vs_reference": {
+  "jev+regex": {
+   "recall_macro": {
+    "diff": -0.008733448239271357,
+    "ci": [
+     -0.01753500551056219,
+     -0.0011526860616623558
+    ]
+   },
+   "recall_macro_half": {
+    "diff": 0.0022843727684149773,
+    "ci": [
+     -0.0034927704027616193,
+     0.00804350608674688
+    ]
+   },
+   "recall_micro": {
+    "diff": 0.0017792155276991073,
+    "ci": [
+     -0.0008758569140300653,
+     0.004581226834946458
+    ]
+   },
+   "standalone_fpr": {
+    "diff": -9.639650105418285e-05,
+    "ci": [
+     -0.0013170402296439209,
+     0.0011576052640642142
+    ]
+   },
+   "safe_tickets": {
+    "diff": 0.020442930153321992,
+    "ci": [
+     -0.005110732538330498,
+     0.04603918228279375
+    ]
+   },
+   "precision": {
+    "diff": 0.00673434166106146,
+    "ci": [
+     -0.006007524907008213,
+     0.01876862267355449
+    ]
+   },
+   "recall/PERSON_NAME": {
+    "diff": 0.003521554341226474,
+    "ci": [
+     0.001684326521929533,
+     0.005756308294999514
+    ]
+   },
+   "recall/INFRASTRUCTURE": {
+    "diff": 0.014114326040931546,
+    "ci": [
+     0.0027848905498173452,
+     0.02901488061980854
+    ]
+   },
+   "recall/EMAIL": {
+    "diff": 0.0025839793281653423,
+    "ci": [
+     0.0,
+     0.008522727272727293
+    ]
+   },
+   "recall/ORGANISATION_ID": {
+    "diff": -0.023419203747072626,
+    "ci": [
+     -0.08372523876901312,
+     0.016920289855072417
+    ]
+   },
+   "recall/ONLINE_ID": {
+    "diff": 0.008146639511201648,
+    "ci": [
+     0.0017147571009099916,
+     0.016393442622950838
+    ]
+   },
+   "recall/PHONE": {
+    "diff": -0.006309148264984188,
+    "ci": [
+     -0.01639614781150248,
+     0.0
+    ]
+   },
+   "recall/FINANCIAL": {
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "recall/GOVERNMENT_ID": {
+    "diff": -0.035019455252918275,
+    "ci": [
+     -0.08620689655172409,
+     0.0
+    ]
+   },
+   "recall/CREDENTIAL": {
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "recall/ADDRESS": {
+    "diff": -0.09836065573770492,
+    "ci": [
+     -0.153439808266541,
+     -0.05580749354005174
+    ]
+   },
+   "recall/DATE_OF_BIRTH": {
+    "diff": 0.03867403314917128,
+    "ci": [
+     0.0054298030958343044,
+     0.08620689655172409
+    ]
+   },
+   "items_only_this": 70,
+   "items_only_reference": 48
+  },
+  "jev": {
+   "recall_macro": {
+    "diff": -0.010213664655548516,
+    "ci": [
+     -0.019042575954772885,
+     -0.002594565237471162
+    ]
+   },
+   "recall_macro_half": {
+    "diff": 0.001388754640619938,
+    "ci": [
+     -0.0046233840807035215,
+     0.0070931354096760695
+    ]
+   },
+   "recall_micro": {
+    "diff": 0.0012131014961584974,
+    "ci": [
+     -0.0015773705210973376,
+     0.004090381102630772
+    ]
+   },
+   "standalone_fpr": {
+    "diff": -0.00022986857943689543,
+    "ci": [
+     -0.001446699670674272,
+     0.0010395912723156332
+    ]
+   },
+   "safe_tickets": {
+    "diff": 0.011925042589437829,
+    "ci": [
+     -0.013628620102214554,
+     0.03752129471890959
+    ]
+   },
+   "precision": {
+    "diff": 0.007263184440898018,
+    "ci": [
+     -0.005480255012988269,
+     0.019680585129924558
+    ]
+   },
+   "recall/PERSON_NAME": {
+    "diff": 0.003400121432908243,
+    "ci": [
+     0.0015176938367987087,
+     0.005660982099661343
+    ]
+   },
+   "recall/INFRASTRUCTURE": {
+    "diff": 0.014114326040931546,
+    "ci": [
+     0.0027848905498173452,
+     0.02901488061980854
+    ]
+   },
+   "recall/EMAIL": {
+    "diff": -0.0025839793281654533,
+    "ci": [
+     -0.01596065541041583,
+     0.005971952924200806
+    ]
+   },
+   "recall/ORGANISATION_ID": {
+    "diff": -0.02810304449648715,
+    "ci": [
+     -0.08755093341494341,
+     0.012922420058139483
+    ]
+   },
+   "recall/ONLINE_ID": {
+    "diff": 0.008146639511201648,
+    "ci": [
+     0.0017147571009099916,
+     0.016393442622950838
+    ]
+   },
+   "recall/PHONE": {
+    "diff": -0.012618296529968487,
+    "ci": [
+     -0.02675809746133643,
+     -0.002941176470588225
+    ]
+   },
+   "recall/FINANCIAL": {
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "recall/GOVERNMENT_ID": {
+    "diff": -0.035019455252918275,
+    "ci": [
+     -0.08620689655172409,
+     0.0
+    ]
+   },
+   "recall/CREDENTIAL": {
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "recall/ADDRESS": {
+    "diff": -0.09836065573770492,
+    "ci": [
+     -0.153439808266541,
+     -0.05580749354005174
+    ]
+   },
+   "recall/DATE_OF_BIRTH": {
+    "diff": 0.03867403314917128,
+    "ci": [
+     0.0054298030958343044,
+     0.08620689655172409
+    ]
+   },
+   "items_only_this": 70,
+   "items_only_reference": 55
+  },
+  "regex": {
+   "recall_macro": {
+    "diff": -0.412800245332289,
+    "ci": [
+     -0.43225716742431897,
+     -0.3941213113369297
+    ]
+   },
+   "recall_macro_half": {
+    "diff": -0.35739694162846014,
+    "ci": [
+     -0.3786235679702852,
+     -0.3369314477816322
+    ]
+   },
+   "recall_micro": {
+    "diff": -0.672543469470279,
+    "ci": [
+     -0.6844066315250107,
+     -0.6604328808656967
+    ]
+   },
+   "standalone_fpr": {
+    "diff": -0.008218419641157845,
+    "ci": [
+     -0.009173557734806981,
+     -0.007331245247677807
+    ]
+   },
+   "safe_tickets": {
+    "diff": -0.8994889267461669,
+    "ci": [
+     -0.9216354344122657,
+     -0.8739352640545145
+    ]
+   },
+   "precision": {
+    "diff": 0.06840538306949351,
+    "ci": [
+     0.05588756770795973,
+     0.08034885440843417
+    ]
+   },
+   "recall/PERSON_NAME": {
+    "diff": -0.8598664238008501,
+    "ci": [
+     -0.8659184312690474,
+     -0.8539638881470555
+    ]
+   },
+   "recall/INFRASTRUCTURE": {
+    "diff": -0.12420606916019761,
+    "ci": [
+     -0.1664563243112153,
+     -0.08855530119708885
+    ]
+   },
+   "recall/EMAIL": {
+    "diff": -0.04651162790697683,
+    "ci": [
+     -0.0755875950622727,
+     -0.0246779388083736
+    ]
+   },
+   "recall/ORGANISATION_ID": {
+    "diff": -0.5737704918032787,
+    "ci": [
+     -0.6666859122401848,
+     -0.4800597513710188
+    ]
+   },
+   "recall/ONLINE_ID": {
+    "diff": -0.7393075356415478,
+    "ci": [
+     -0.8065271430463796,
+     -0.6698806080724901
+    ]
+   },
+   "recall/PHONE": {
+    "diff": -0.003154574132492094,
+    "ci": [
+     -0.010383345028673796,
+     0.0
+    ]
+   },
+   "recall/FINANCIAL": {
+    "diff": -0.05836575875486383,
+    "ci": [
+     -0.12840466926070038,
+     -0.0069097425066283235
+    ]
+   },
+   "recall/GOVERNMENT_ID": {
+    "diff": -0.30350194552529186,
+    "ci": [
+     -0.4027582698871095,
+     -0.20676652073221025
+    ]
+   },
+   "recall/CREDENTIAL": {
+    "diff": -0.16901408450704225,
+    "ci": [
+     -0.2322551342812006,
+     -0.10581221785350226
+    ]
+   },
+   "recall/ADDRESS": {
+    "diff": -0.9890710382513661,
+    "ci": [
+     -1.0,
+     -0.9716261398176291
+    ]
+   },
+   "recall/DATE_OF_BIRTH": {
+    "diff": -0.6740331491712708,
+    "ci": [
+     -0.7519613739641807,
+     -0.5822330132402154
+    ]
+   },
+   "items_only_this": 1,
+   "items_only_reference": 8317
+  }
+ },
+ "pairwise_macro": {
+  "pii-tracer": {
+   "jev+regex": {
+    "diff": 0.008733448239271357,
+    "ci": [
+     0.0011526860616623558,
+     0.017535005510562186
+    ]
+   },
+   "jev": {
+    "diff": 0.010213664655548516,
+    "ci": [
+     0.0025945652374711583,
+     0.01904257595477288
+    ]
+   },
+   "regex": {
+    "diff": 0.412800245332289,
+    "ci": [
+     0.3941213113369297,
+     0.43225716742431897
+    ]
+   }
+  },
+  "jev+regex": {
+   "pii-tracer": {
+    "diff": -0.008733448239271357,
+    "ci": [
+     -0.01753500551056219,
+     -0.0011526860616623558
+    ]
+   },
+   "jev": {
+    "diff": 0.001480216416277158,
+    "ci": [
+     -0.0004459895229647154,
+     0.004012558170715999
+    ]
+   },
+   "regex": {
+    "diff": 0.4040667970930176,
+    "ci": [
+     0.3858652723897756,
+     0.4235381671586846
+    ]
+   }
+  },
+  "jev": {
+   "pii-tracer": {
+    "diff": -0.010213664655548516,
+    "ci": [
+     -0.019042575954772885,
+     -0.002594565237471162
+    ]
+   },
+   "jev+regex": {
+    "diff": -0.001480216416277158,
+    "ci": [
+     -0.004012558170715999,
+     0.00044598952296471536
+    ]
+   },
+   "regex": {
+    "diff": 0.40258658067674047,
+    "ci": [
+     0.3837102088204859,
+     0.4229028043114068
+    ]
+   }
+  },
+  "regex": {
+   "pii-tracer": {
+    "diff": -0.412800245332289,
+    "ci": [
+     -0.43225716742431897,
+     -0.3941213113369297
+    ]
+   },
+   "jev+regex": {
+    "diff": -0.4040667970930176,
+    "ci": [
+     -0.4235381671586846,
+     -0.3858652723897756
+    ]
+   },
+   "jev": {
+    "diff": -0.40258658067674047,
+    "ci": [
+     -0.4229028043114068,
+     -0.3837102088204859
+    ]
+   }
+  }
+ }
+}

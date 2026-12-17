@@ -1,0 +1,57 @@
+{
+ "name": "jev+regex",
+ "pipeline": "pipelines/jev/final_regex",
+ "regex": "v1_rules",
+ "config": {
+  "model": "jev-1.14.0",
+  "code_sha": "550f00042ee1",
+  "variant": "V0S",
+  "design_code_sha": "5f6e2cca5bf6",
+  "design": {
+   "kind": "word",
+   "definition": "policy",
+   "window": "value",
+   "target": "marker",
+   "phrasing": "part",
+   "criteria": false,
+   "language": "en",
+   "pieces": false,
+   "salt": "",
+   "policy": "v2",
+   "wording": "short"
+  },
+  "config_sha": "765ee1e4b4ac",
+  "skip_list": "skip_words.txt",
+  "skip_sha": "d8504fc0f28d",
+  "jev_min_score": 0.01,
+  "jev_type": "type of an overlapping regex hit, else PERSON_NAME",
+  "cost": "real tokens when asked; cached answers: character estimate x 0.752",
+  "base_attempt": "final",
+  "regex_kept": "hard hits only (score 1.0)",
+  "final_sha": "0ab420a2fc44"
+ },
+ "target_loss": null,
+ "notes": [
+  "Jev + regex, run \"jev+regex\" (a control, not the chosen system): the Jev spans of final/ unchanged, plus the regex hard hits (score 1.0); soft hits dropped. Jev spans take the type of a regex hit they overlap, else PERSON_NAME. Same answers and cache as final/, so on tickets it has run this asks nothing. cost_usd as final/'s (regex costs ~4 ms of CPU)."
+ ],
+ "splits": {
+  "dev": {
+   "started": "2026-12-10T19:28:40",
+   "tickets": 732,
+   "finished": "2026-12-10T19:28:45",
+   "ok": 732,
+   "failed": 0,
+   "not_run": 0,
+   "counters": {}
+  },
+  "test": {
+   "started": "2026-12-10T20:34:00",
+   "tickets": 1705,
+   "finished": "2026-12-10T20:34:12",
+   "ok": 1705,
+   "failed": 0,
+   "not_run": 0,
+   "counters": {}
+  }
+ }
+}

@@ -1,0 +1,169 @@
+### 1. Definition: policy v1 (D2) vs policy v2 (P2); D2r = D2 repeated, Jev's run-to-run noise   [tune, 100 tickets]
+set tune: 100 tickets (90 with PII), 1954 gold items; budget 1%
+system: regex v1 hard hits + Jev
+
+## D2   (tickets ok 100, failed 0, missing 0 | questions/ticket 451 | full cost 47.1k tokens/ticket, $1.980/1k tickets | paid here 47.2k/ticket)
+  operating point t = 0.6700: macro recall  82.0 [78.7–85.5] | standalone FPR 0.99% | micro recall  94.3 | safe tickets  53.3
+  Jev alone: chunk recall at 1% of non-PII chunks  89.8 [86.9–92.2]
+  recall by type: PERSON_NAME 96.8, INFRASTRUCTURE 98.8, EMAIL 100.0, ORGANISATION_ID 100.0, ONLINE_ID 75.3, PHONE 75.9, FINANCIAL 100.0, GOVERNMENT_ID 100.0, CREDENTIAL 100.0, ADDRESS 0.0, DATE_OF_BIRTH 54.8
+  ≥50% of an item redacted (partial redaction counts): macro  90.6 | PERSON_NAME 97.0, INFRASTRUCTURE 98.8, ONLINE_ID 75.3, PHONE 75.9, ADDRESS 91.7, DATE_OF_BIRTH 58.1
+  standalone decoy tokens: unplanned/adjudicated 25, masked_card 20, env_ref 10, doc_placeholder 6, sample_name 6, test_card 4, aws_example 4, placeholder 4
+
+## P2   (tickets ok 100, failed 0, missing 0 | questions/ticket 451 | full cost 47.4k tokens/ticket, $1.989/1k tickets | paid here 47.4k/ticket)
+  operating point t = 0.6500: macro recall  98.8 [97.3–100.0] | standalone FPR 0.85% | micro recall  99.7 | safe tickets  94.4
+  Jev alone: chunk recall at 1% of non-PII chunks  97.8 [97.0–98.6]
+  recall by type: PERSON_NAME 99.8, INFRASTRUCTURE 99.6, EMAIL 100.0, ORGANISATION_ID 100.0, ONLINE_ID 100.0, PHONE 100.0, FINANCIAL 100.0, GOVERNMENT_ID 100.0, CREDENTIAL 100.0, ADDRESS 87.5, DATE_OF_BIRTH 100.0
+  ≥50% of an item redacted (partial redaction counts): macro 100.0 | PERSON_NAME 99.9, INFRASTRUCTURE 99.6
+  standalone decoy tokens: broadcast_mac 48, hotline 27, masked_card 18, unplanned/adjudicated 16, iban_placeholder 11, loopback 8, doc_placeholder 6, sample_name 6
+
+## paired differences against D2 (95% interval; * = excludes 0)
+  variant            Δ macro recall         interval     Δ chunk recall         interval
+  P2                         +16.9      [13.2–20.7]*             +8.1       [5.8–10.7]*
+
+## noise: D2r vs D2, on the 100 tickets ok in both
+  per chunk |Δp| over 45517 chunks: max 0.4000, mean 0.0096, > 0.01 on 39.6%
+  noise floor: Δ macro recall -0.0 [-0.9–1.5], Δ chunk recall -0.1. A variant counts as better only if marked * and its gain exceeds |Δ| here.
+
+### 2. Context around the word, and shorter wording (QS, V0S), against P2   [tune]
+set tune: 100 tickets (90 with PII), 1954 gold items; budget 1%
+system: regex v1 hard hits + Jev
+
+## P2   (tickets ok 100, failed 0, missing 0 | questions/ticket 451 | full cost 47.4k tokens/ticket, $1.989/1k tickets | paid here 47.4k/ticket)
+  operating point t = 0.6500: macro recall  98.8 [97.3–100.0] | standalone FPR 0.85% | micro recall  99.7 | safe tickets  94.4
+  Jev alone: chunk recall at 1% of non-PII chunks  97.8 [97.0–98.6]
+  recall by type: PERSON_NAME 99.8, INFRASTRUCTURE 99.6, EMAIL 100.0, ORGANISATION_ID 100.0, ONLINE_ID 100.0, PHONE 100.0, FINANCIAL 100.0, GOVERNMENT_ID 100.0, CREDENTIAL 100.0, ADDRESS 87.5, DATE_OF_BIRTH 100.0
+  ≥50% of an item redacted (partial redaction counts): macro 100.0 | PERSON_NAME 99.9, INFRASTRUCTURE 99.6
+  standalone decoy tokens: broadcast_mac 48, hotline 27, masked_card 18, unplanned/adjudicated 16, iban_placeholder 11, loopback 8, doc_placeholder 6, sample_name 6
+
+## V0   (tickets ok 100, failed 0, missing 0 | questions/ticket 319 | full cost 17.1k tokens/ticket, $0.716/1k tickets | paid here 17.1k/ticket)
+  operating point t = 0.6000: macro recall  97.1 [94.6–99.1] | standalone FPR 0.99% | micro recall  99.2 | safe tickets  92.2
+  Jev alone: chunk recall at 1% of non-PII chunks  96.8 [95.8–97.7]
+  recall by type: PERSON_NAME 99.8, INFRASTRUCTURE 97.5, EMAIL 100.0, ORGANISATION_ID 100.0, ONLINE_ID 100.0, PHONE 100.0, FINANCIAL 100.0, GOVERNMENT_ID 100.0, CREDENTIAL 100.0, ADDRESS 70.8, DATE_OF_BIRTH 100.0
+  ≥50% of an item redacted (partial redaction counts): macro  99.8 | PERSON_NAME 99.9, INFRASTRUCTURE 97.5
+  standalone decoy tokens: broadcast_mac 48, hotline 31, masked_card 24, unplanned/adjudicated 17, test_card 15, invoice 12, iban_placeholder 10, np_branch 9
+
+## V1   (tickets ok 100, failed 0, missing 0 | questions/ticket 319 | full cost 37.3k tokens/ticket, $1.566/1k tickets | paid here 37.3k/ticket)
+  operating point t = 0.6300: macro recall  99.4 [98.0–100.0] | standalone FPR 1.00% | micro recall  99.8 | safe tickets  96.7
+  Jev alone: chunk recall at 1% of non-PII chunks  97.9 [97.2–98.7]
+  recall by type: PERSON_NAME 100.0, INFRASTRUCTURE 99.6, EMAIL 100.0, ORGANISATION_ID 97.8, ONLINE_ID 100.0, PHONE 100.0, FINANCIAL 100.0, GOVERNMENT_ID 100.0, CREDENTIAL 100.0, ADDRESS 95.8, DATE_OF_BIRTH 100.0
+  ≥50% of an item redacted (partial redaction counts): macro  99.8 | INFRASTRUCTURE 99.6, ORGANISATION_ID 97.8
+  standalone decoy tokens: broadcast_mac 48, hotline 31, masked_card 20, unplanned/adjudicated 16, loopback 8, doc_placeholder 6, sample_name 6, famous 6
+
+## W3   (tickets ok 100, failed 0, missing 0 | questions/ticket 449 | full cost 39.0k tokens/ticket, $1.638/1k tickets | paid here 34.8k/ticket)
+  operating point t = 0.6600: macro recall  99.9 [99.6–100.0] | standalone FPR 0.82% | micro recall  99.7 | safe tickets  97.8
+  Jev alone: chunk recall at 1% of non-PII chunks  98.0 [97.2–98.8]
+  recall by type: PERSON_NAME 99.8, INFRASTRUCTURE 98.8, EMAIL 100.0, ORGANISATION_ID 100.0, ONLINE_ID 100.0, PHONE 100.0, FINANCIAL 100.0, GOVERNMENT_ID 100.0, CREDENTIAL 100.0, ADDRESS 100.0, DATE_OF_BIRTH 100.0
+  ≥50% of an item redacted (partial redaction counts): macro  99.9 | PERSON_NAME 99.9, INFRASTRUCTURE 98.8
+  standalone decoy tokens: broadcast_mac 48, hotline 32, masked_card 20, unplanned/adjudicated 16, iban_placeholder 8, np_branch 6, doc_placeholder 6, sample_name 6
+
+## W6L   (tickets ok 100, failed 0, missing 0 | questions/ticket 451 | full cost 48.2k tokens/ticket, $2.026/1k tickets | paid here 40.2k/ticket)
+  operating point t = 0.6200: macro recall  99.1 [97.9–100.0] | standalone FPR 0.97% | micro recall  99.7 | safe tickets  95.6
+  Jev alone: chunk recall at 1% of non-PII chunks  97.8 [97.1–98.6]
+  recall by type: PERSON_NAME 99.9, INFRASTRUCTURE 98.8, EMAIL 100.0, ORGANISATION_ID 100.0, ONLINE_ID 100.0, PHONE 100.0, FINANCIAL 100.0, GOVERNMENT_ID 100.0, CREDENTIAL 100.0, ADDRESS 91.7, DATE_OF_BIRTH 100.0
+  ≥50% of an item redacted (partial redaction counts): macro  99.9 | PERSON_NAME 99.9, INFRASTRUCTURE 98.8
+  standalone decoy tokens: broadcast_mac 48, hotline 31, masked_card 20, unplanned/adjudicated 16, iban_placeholder 11, np_branch 8, loopback 8, test_card 7
+
+## W12   (tickets ok 100, failed 0, missing 0 | questions/ticket 451 | full cost 61.8k tokens/ticket, $2.597/1k tickets | paid here 49.5k/ticket)
+  operating point t = 0.6100: macro recall  98.8 [97.3–100.0] | standalone FPR 0.98% | micro recall  99.7 | safe tickets  95.6
+  Jev alone: chunk recall at 1% of non-PII chunks  98.2 [97.3–99.0]
+  recall by type: PERSON_NAME 99.8, INFRASTRUCTURE 99.6, EMAIL 100.0, ORGANISATION_ID 100.0, ONLINE_ID 100.0, PHONE 100.0, FINANCIAL 100.0, GOVERNMENT_ID 100.0, CREDENTIAL 100.0, ADDRESS 87.5, DATE_OF_BIRTH 100.0
+  ≥50% of an item redacted (partial redaction counts): macro 100.0 | PERSON_NAME 99.9, INFRASTRUCTURE 99.6
+  standalone decoy tokens: broadcast_mac 48, hotline 34, masked_card 21, unplanned/adjudicated 16, iban_placeholder 13, loopback 8, test_card 6, doc_placeholder 6
+
+## WL   (tickets ok 100, failed 0, missing 0 | questions/ticket 451 | full cost 82.2k tokens/ticket, $3.452/1k tickets | paid here 63.0k/ticket)
+  operating point t = 0.6300: macro recall  98.8 [97.3–100.0] | standalone FPR 0.88% | micro recall  99.7 | safe tickets  95.6
+  Jev alone: chunk recall at 1% of non-PII chunks  98.4 [97.6–99.1]
+  recall by type: PERSON_NAME 99.9, INFRASTRUCTURE 99.6, EMAIL 100.0, ORGANISATION_ID 100.0, ONLINE_ID 100.0, PHONE 100.0, FINANCIAL 100.0, GOVERNMENT_ID 100.0, CREDENTIAL 100.0, ADDRESS 87.5, DATE_OF_BIRTH 100.0
+  ≥50% of an item redacted (partial redaction counts): macro 100.0 | PERSON_NAME 99.9, INFRASTRUCTURE 99.6
+  standalone decoy tokens: broadcast_mac 48, hotline 37, masked_card 20, unplanned/adjudicated 16, loopback 8, iban_placeholder 7, doc_placeholder 6, sample_name 6
+
+## QS   (tickets ok 100, failed 0, missing 0 | questions/ticket 451 | full cost 43.6k tokens/ticket, $1.830/1k tickets | paid here 43.6k/ticket)
+  operating point t = 0.6300: macro recall  98.7 [97.2–99.9] | standalone FPR 0.99% | micro recall  99.4 | safe tickets  94.4
+  Jev alone: chunk recall at 1% of non-PII chunks  97.9 [96.9–98.6]
+  recall by type: PERSON_NAME 99.8, INFRASTRUCTURE 98.8, EMAIL 100.0, ORGANISATION_ID 95.6, ONLINE_ID 100.0, PHONE 100.0, FINANCIAL 100.0, GOVERNMENT_ID 100.0, CREDENTIAL 100.0, ADDRESS 91.7, DATE_OF_BIRTH 100.0
+  ≥50% of an item redacted (partial redaction counts): macro  99.5 | PERSON_NAME 99.9, INFRASTRUCTURE 98.8, ORGANISATION_ID 95.6
+  standalone decoy tokens: broadcast_mac 48, hotline 29, masked_card 19, iban_placeholder 16, unplanned/adjudicated 16, doc_placeholder 6, sample_name 6, placeholder 6
+
+## V0S   (tickets ok 100, failed 0, missing 0 | questions/ticket 319 | full cost 13.9k tokens/ticket, $0.582/1k tickets | paid here 13.9k/ticket)
+  operating point t = 0.5400: macro recall  97.7 [95.6–99.5] | standalone FPR 1.00% | micro recall  99.4 | safe tickets  92.2
+  Jev alone: chunk recall at 1% of non-PII chunks  97.1 [96.2–97.9]
+  recall by type: PERSON_NAME 99.8, INFRASTRUCTURE 99.6, EMAIL 100.0, ORGANISATION_ID 95.6, ONLINE_ID 100.0, PHONE 100.0, FINANCIAL 100.0, GOVERNMENT_ID 100.0, CREDENTIAL 100.0, ADDRESS 79.2, DATE_OF_BIRTH 100.0
+  ≥50% of an item redacted (partial redaction counts): macro  99.6 | PERSON_NAME 99.9, INFRASTRUCTURE 99.6, ORGANISATION_ID 95.6
+  standalone decoy tokens: broadcast_mac 48, hotline 31, unplanned/adjudicated 23, masked_card 20, test_card 14, iban_placeholder 12, invoice 12, loopback 8
+
+## paired differences against P2 (95% interval; * = excludes 0)
+  variant            Δ macro recall         interval     Δ chunk recall         interval
+  V0                          -1.7      [-4.3–-0.3]*             -1.0      [-1.6–-0.5]*
+  V1                          +0.6       [-0.9–1.4]              +0.0       [-0.3–0.6] 
+  W3                          +1.1       [-0.1–2.3]              +0.2       [-0.2–0.4] 
+  W6L                         +0.3       [-0.9–1.1]              -0.0       [-0.3–0.3] 
+  W12                         +0.0       [-1.0–1.0]              +0.3       [-0.1–0.8] 
+  WL                          +0.0       [-0.9–1.1]              +0.6        [0.2–1.0]*
+  QS                          -0.1       [-2.2–1.4]              +0.0       [-0.5–0.4] 
+  V0S                         -1.2       [-4.3–0.0]              -0.7      [-1.3–-0.2]*
+
+### 3. The three leads on a fresh set   [check, 100 tickets]
+set check: 100 tickets (90 with PII), 1821 gold items; budget 1%
+system: regex v1 hard hits + Jev
+
+## P2   (tickets ok 100, failed 0, missing 0 | questions/ticket 447 | full cost 47.6k tokens/ticket, $1.999/1k tickets | paid here 47.8k/ticket)
+  operating point t = 0.6100: macro recall  96.6 [94.5–99.4] | standalone FPR 0.90% | micro recall  98.9 | safe tickets  93.3
+  Jev alone: chunk recall at 1% of non-PII chunks  98.2 [97.3–99.0]
+  recall by type: PERSON_NAME 100.0, INFRASTRUCTURE 99.4, EMAIL 100.0, ORGANISATION_ID 77.4, ONLINE_ID 100.0, PHONE 100.0, FINANCIAL 100.0, GOVERNMENT_ID 92.1, CREDENTIAL 100.0, ADDRESS 93.8, DATE_OF_BIRTH 100.0
+  ≥50% of an item redacted (partial redaction counts): macro  97.7 | INFRASTRUCTURE 99.4, ORGANISATION_ID 77.4, GOVERNMENT_ID 97.4
+  standalone decoy tokens: doc_placeholder 18, np_branch 17, test_user 15, sample_name 15, masked_card 14, emulator_imei 13, iban_placeholder 13, phone_mask 9
+
+## W3   (tickets ok 100, failed 0, missing 0 | questions/ticket 446 | full cost 39.1k tokens/ticket, $1.642/1k tickets | paid here 34.8k/ticket)
+  operating point t = 0.6100: macro recall  97.0 [95.2–99.6] | standalone FPR 0.96% | micro recall  99.0 | safe tickets  93.3
+  Jev alone: chunk recall at 1% of non-PII chunks  98.1 [97.2–98.9]
+  recall by type: PERSON_NAME 100.0, INFRASTRUCTURE 98.8, EMAIL 100.0, ORGANISATION_ID 77.4, ONLINE_ID 100.0, PHONE 100.0, FINANCIAL 100.0, GOVERNMENT_ID 97.4, CREDENTIAL 100.0, ADDRESS 93.8, DATE_OF_BIRTH 100.0
+  ≥50% of an item redacted (partial redaction counts): macro  97.6 | INFRASTRUCTURE 98.8, ORGANISATION_ID 77.4, GOVERNMENT_ID 97.4
+  standalone decoy tokens: doc_placeholder 18, np_branch 17, sample_name 16, test_user 15, masked_card 14, iban_placeholder 14, emulator_imei 13, phone_mask 10
+
+## V0S   (tickets ok 100, failed 0, missing 0 | questions/ticket 317 | full cost 13.8k tokens/ticket, $0.579/1k tickets | paid here 13.8k/ticket)
+  operating point t = 0.5100: macro recall  97.5 [95.0–100.0] | standalone FPR 0.98% | micro recall  99.2 | safe tickets  96.7
+  Jev alone: chunk recall at 1% of non-PII chunks  97.5 [96.3–98.4]
+  recall by type: PERSON_NAME 100.0, INFRASTRUCTURE 100.0, EMAIL 100.0, ORGANISATION_ID 82.3, ONLINE_ID 100.0, PHONE 100.0, FINANCIAL 100.0, GOVERNMENT_ID 100.0, CREDENTIAL 100.0, ADDRESS 90.6, DATE_OF_BIRTH 100.0
+  ≥50% of an item redacted (partial redaction counts): macro  98.4 | ORGANISATION_ID 82.3
+  standalone decoy tokens: iban_placeholder 20, doc_placeholder 18, sample_name 18, masked_card 14, role_email 14, emulator_imei 13, test_user 12, phone_mask 10
+
+## paired differences against P2 (95% interval; * = excludes 0)
+  variant            Δ macro recall         interval     Δ chunk recall         interval
+  W3                          +0.4       [-0.9–1.4]              -0.1       [-0.4–0.3] 
+  V0S                         +0.9       [-2.3–2.3]              -0.7       [-1.4–0.0] 
+
+### 4. The chosen variant, V0S, with the skip list   [check]
+skip list skip_words.txt (59230 words): V0S: 48.9% of chunks not asked (scored 0)
+skip list skip_words.txt (59230 words): P2: 48.9% of chunks not asked (scored 0)
+set check: 100 tickets (90 with PII), 1821 gold items; budget 1%
+system: regex v1 hard hits + Jev
+
+## V0S   (tickets ok 100, failed 0, missing 0 | questions/ticket 167 | full cost 8.3k tokens/ticket, $0.350/1k tickets | paid here 13.8k/ticket)
+  operating point t = 0.5100: macro recall  97.5 [95.0–100.0] | standalone FPR 0.71% | micro recall  99.2 | safe tickets  96.7
+  Jev alone: chunk recall at 1% of non-PII chunks  98.3 [97.3–99.1]
+  recall by type: PERSON_NAME 100.0, INFRASTRUCTURE 100.0, EMAIL 100.0, ORGANISATION_ID 82.3, ONLINE_ID 100.0, PHONE 100.0, FINANCIAL 100.0, GOVERNMENT_ID 100.0, CREDENTIAL 100.0, ADDRESS 90.6, DATE_OF_BIRTH 100.0
+  ≥50% of an item redacted (partial redaction counts): macro  98.4 | ORGANISATION_ID 82.3
+  standalone decoy tokens: iban_placeholder 20, doc_placeholder 18, sample_name 18, masked_card 14, role_email 14, emulator_imei 13, test_user 12, phone_mask 10
+
+## P2   (tickets ok 100, failed 0, missing 0 | questions/ticket 228 | full cost 25.1k tokens/ticket, $1.053/1k tickets | paid here 47.8k/ticket)
+  operating point t = 0.5600: macro recall  97.6 [95.8–99.9] | standalone FPR 0.83% | micro recall  99.1 | safe tickets  95.6
+  Jev alone: chunk recall at 1% of non-PII chunks  99.1 [98.3–99.7]
+  recall by type: PERSON_NAME 100.0, INFRASTRUCTURE 99.4, EMAIL 100.0, ORGANISATION_ID 77.4, ONLINE_ID 100.0, PHONE 100.0, FINANCIAL 100.0, GOVERNMENT_ID 100.0, CREDENTIAL 100.0, ADDRESS 96.9, DATE_OF_BIRTH 100.0
+  ≥50% of an item redacted (partial redaction counts): macro  97.9 | INFRASTRUCTURE 99.4, ORGANISATION_ID 77.4
+  standalone decoy tokens: np_branch 19, doc_placeholder 18, sample_name 16, iban_placeholder 16, test_user 15, masked_card 14, emulator_imei 13, phone_mask 9
+
+## paired differences against P2 (95% interval; * = excludes 0)
+  variant            Δ macro recall         interval     Δ chunk recall         interval
+  V0S                         -0.1       [-1.6–1.3]              -0.8      [-1.4–-0.3]*
+
+### 5. V0S on the last untouched set   [confirm, 100 tickets]
+skip list skip_words.txt (59230 words): V0S: 48.0% of chunks not asked (scored 0)
+set confirm: 100 tickets (90 with PII), 1934 gold items; budget 1%
+system: regex v1 hard hits + Jev
+
+## V0S   (tickets ok 100, failed 0, missing 0 | questions/ticket 167 | full cost 8.2k tokens/ticket, $0.345/1k tickets | paid here 13.4k/ticket)
+  operating point t = 0.5000: macro recall  99.5 [98.8–100.0] | standalone FPR 0.84% | micro recall  99.8 | safe tickets  95.6
+  Jev alone: chunk recall at 1% of non-PII chunks  98.5 [97.9–99.1]
+  recall by type: PERSON_NAME 100.0, INFRASTRUCTURE 99.2, EMAIL 100.0, ORGANISATION_ID 98.3, ONLINE_ID 100.0, PHONE 100.0, FINANCIAL 100.0, GOVERNMENT_ID 100.0, CREDENTIAL 100.0, ADDRESS 97.3, DATE_OF_BIRTH 100.0
+  ≥50% of an item redacted (partial redaction counts): macro  99.8 | INFRASTRUCTURE 99.2, ORGANISATION_ID 98.3
+  standalone decoy tokens: broadcast_mac 30, hotline 29, unplanned/adjudicated 24, masked_card 22, loopback 16, role_email 16, sample_name 14, public_site 12

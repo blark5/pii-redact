@@ -1,0 +1,62 @@
+{
+ "name": "jev",
+ "pipeline": "pipelines/jev/final",
+ "regex": null,
+ "config": {
+  "model": "jev-1.14.0",
+  "code_sha": "1e0befc4a020",
+  "variant": "V0S",
+  "design_code_sha": "5f6e2cca5bf6",
+  "design": {
+   "kind": "word",
+   "definition": "policy",
+   "window": "value",
+   "target": "marker",
+   "phrasing": "part",
+   "criteria": false,
+   "language": "en",
+   "pieces": false,
+   "salt": "",
+   "policy": "v2",
+   "wording": "short"
+  },
+  "config_sha": "765ee1e4b4ac",
+  "skip_list": "skip_words.txt",
+  "skip_sha": "d8504fc0f28d",
+  "jev_min_score": 0.01,
+  "jev_type": "PERSON_NAME",
+  "cost": "real tokens when asked; cached answers: character estimate x 0.752"
+ },
+ "target_loss": null,
+ "notes": [
+  "The chosen Jev system, run \"jev\" (design variant V0S, no regex): one Noul per distinct word value of the ticket, with no context and a short wording, asked over the ticket and redaction policy v2 (design.py). Words on skip_words.txt (59k forms written from general language knowledge, not from the data, then reviewed adversarially; exact match) are never asked. Every chunk takes its value's P(yes) as its score. No regex: on dev, regex v1 hard hits on top of Jev changed macro recall by -0.04 [-0.55, +0.33] points. Every span is typed PERSON_NAME: Jev was asked \"PII or not\", not which kind, and the type doesn't enter recall or FPR. cost_usd is what the ticket's request costs: real tokens when asked; for answers reused from the cache, the request's character estimate times V0S's measured real/estimated token ratio."
+ ],
+ "splits": {
+  "dev": {
+   "started": "2026-12-10T19:26:26",
+   "tickets": 732,
+   "finished": "2026-12-10T19:27:44",
+   "ok": 732,
+   "failed": 0,
+   "not_run": 0,
+   "counters": {
+    "requests": 432,
+    "questions": 2255,
+    "input_tokens": 1465046
+   }
+  },
+  "test": {
+   "started": "2026-12-10T19:46:55",
+   "tickets": 1705,
+   "finished": "2026-12-10T20:33:29",
+   "ok": 1705,
+   "failed": 0,
+   "not_run": 0,
+   "counters": {
+    "requests": 1705,
+    "questions": 291144,
+    "input_tokens": 15304514
+   }
+  }
+ }
+}

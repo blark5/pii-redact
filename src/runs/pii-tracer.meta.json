@@ -1,0 +1,24 @@
+{
+ "name": "pii-tracer",
+ "pipeline": "pipelines/pii_tracer",
+ "regex": "v1_rules",
+ "split_note": "dev and test",
+ "config": {
+  "what": "Regex + PII-Tracer + learned scorer: gradient-boosted trees (scikit-learn HistGradientBoostingClassifier) over ~155 columns per token (PII-Tracer scores, regex hits, same value elsewhere, word shape, cue words, placeholder signs, place in the ticket, comment headers, timestamp next to a date) give P(token is PII); a second small model gives the type. One cutoff on the probability. No login matching."
+ },
+ "splits": {
+  "dev": {
+   "tickets": 732,
+   "source": "5-fold cross-fitted dev predictions (src/pipelines/pii_tracer/train.py)"
+  },
+  "test": {
+   "tickets": 1705,
+   "source": "final model trained on all dev tickets (src/pipelines/pii_tracer/train.py)",
+   "made_by": "src/pipelines/pii_tracer/train.py"
+  }
+ },
+ "notes": [
+  "Regex + PII-Tracer + learned scorer (train.py). Dev: cross-fitted probabilities, each ticket scored by a model that never saw it; evaluate.py picks the cutoff on these same dev tickets, so the dev numbers are slightly optimistic. Test: the final model, trained on all dev tickets.",
+  "See README.md (Caveats): cue words and header patterns favour this synthetic dataset; take its lead as an upper bound."
+ ]
+}

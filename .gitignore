@@ -1,0 +1,29 @@
+# Local only: earlier versions, raw source datasets, notes (not part of the published repo)
+archive/
+
+# Python / tooling
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+
+# Large files that can be regenerated or unpacked:
+# dataset (packed in data/dataset.tar.gz; contains synthetic secret-shaped strings)
+data/dataset.jsonl
+# benchmark split files, rebuilt from data/dataset.jsonl by src/benchmark/build.py
+src/benchmark/data/*.jsonl
+# run files, packed in src/runs/runs.tar.gz
+src/runs/*.jsonl
+# raw request logs of the Jev runs
+src/logs/
+# cached Jev answers (78 MB); without it, a Jev run calls the API again
+src/pipelines/jev/cache/
+# Jev experiment scores (packed in scores.tar.gz), request logs, and intermediate skip lists
+src/pipelines/jev/experiments/scores/
+src/pipelines/jev/experiments/logs/
+src/pipelines/jev/experiments/skip_words/skip_words_general.txt
+src/pipelines/jev/experiments/skip_words/skip_words_general_lc.txt
+# PII-Tracer intermediate files (logits, decoded spans, model): made by the scripts in that folder
+src/pipelines/pii_tracer/data/

@@ -1,0 +1,214 @@
+wrote 90157 words to skip_words_general.raw.txt
+
+kept per source category:
+  acronyms                         347
+  en:adjectives                    694
+  en:adverbs_extra                 36
+  en:banking_commerce_telecom      484
+  en:function                      958
+  en:labels_address                280
+  en:nouns                         2174
+  en:time                          232
+  en:verbs                         2224
+  literal                          204
+  ru:adjectives                    7214
+  ru:adverbs                       419
+  ru:conjunctions_particles        185
+  ru:jargon                        2194
+  ru:labels_address                582
+  ru:nouns_banking                 1358
+  ru:nouns_ecommerce               470
+  ru:nouns_it                      5232
+  ru:nouns_telecom                 418
+  ru:numerals                      484
+  ru:politeness                    872
+  ru:prepositions                  88
+  ru:pronouns                      734
+  ru:time                          736
+  ru:verbs                         22076
+  tech:names                       565
+  uk:adjectives                    5258
+  uk:adverbs                       616
+  uk:conjunctions_particles        205
+  uk:jargon                        2246
+  uk:labels_address                696
+  uk:nouns_banking                 1582
+  uk:nouns_ecommerce               620
+  uk:nouns_it                      6032
+  uk:nouns_telecom                 514
+  uk:numerals                      866
+  uk:politeness                    491
+  uk:prepositions                  182
+  uk:pronouns                      1251
+  uk:time                          874
+  uk:verbs                         17464
+kept per language/source: {'uk': 38897, 'ru': 43062, 'en': 7082, 'tech': 565, 'acronyms': 347, 'literal': 204}
+
+removed per filter (candidate tokens, case variants counted separately):
+  pymorphy_name_tag            860
+  en_surname                   166
+  credential                   49
+  manual_name                  28
+  single_letter                22
+  not_a_single_token           22
+  digits                       16
+  hex_looking                  14
+  two_letter_not_whitelisted   13
+  en_given_name                12
+  handle                       4
+
+warnings (111):
+   uk: closed-class word kept literal: 'кожен'
+   uk: closed-class word kept literal: 'жоден'
+   uk: closed-class word kept literal: 'теж'
+   uk: closed-class word kept literal: 'мовляв'
+   uk: closed-class word kept literal: 'неа'
+   uk: closed-class word kept literal: 'ще'
+   uk: closed-class word kept literal: 'вже'
+   uk: closed-class word kept literal: 'уже'
+   uk: closed-class word kept literal: 'ой'
+   uk: closed-class word kept literal: 'ох'
+   uk: closed-class word kept literal: 'ах'
+   uk: closed-class word kept literal: 'ех'
+   uk: non-lemma 'автоматом' expanded as NOUN of 'автомат'
+   uk: non-lemma 'можна' expanded as ADJF of 'можний'
+   uk: non-lemma 'варто' expanded as NOUN of 'варта'
+   uk: kept literal: 'вже-таки'
+   uk: non-lemma 'доброго' expanded as NOUN of 'добре'
+   uk: non-lemma 'будь' expanded as VERB of 'бути'
+   uk: predicted paradigm for 'викатувати' (VERB,impf infn)
+   uk: predicted paradigm for 'викатити' (VERB,Slng,impf infn)
+   uk: predicted paradigm for 'ескалювати' (VERB,impf infn)
+   uk: predicted paradigm for 'логувати' (VERB,impf infn)
+   uk: predicted paradigm for 'логуватися' (VERB,Refl,impf infn)
+   uk: predicted paradigm for 'естімейт' (NOUN,masc,inan nomn)
+   uk: predicted paradigm for 'сервер-додаток' (NOUN,inan masc,nomn)
+   uk: predicted paradigm for 'фронтенд' (NOUN,inan masc,nomn)
+   uk: predicted paradigm for 'клієнт-сервер' (NOUN,anim masc,nomn)
+   uk: predicted paradigm for 'оновлювач' (NOUN,inan masc,nomn)
+   uk: non-lemma 'кошти' expanded as NOUN of 'кошт'
+   uk: non-lemma 'реквізити' expanded as NOUN of 'реквізит'
+   uk: predicted paradigm for 'чарджбек' (NOUN,anim masc,nomn)
+   uk: non-lemma 'відсотки' expanded as NOUN of 'відсоток'
+   uk: predicted paradigm for 'поштомат' (NOUN,inan masc,nomn)
+   uk: predicted paradigm for 'невалідний' (ADJF masc,nomn)
+   ru: closed-class word kept literal: 'во'
+   ru: closed-class word kept literal: 'ко'
+   ru: closed-class word kept literal: 'изо'
+   ru: closed-class word kept literal: 'т.е'
+   ru: closed-class word kept literal: 'ок'
+   ru: closed-class word kept literal: 'как-бы'
+   ru: non-lemma 'раньше' expanded as COMP of 'ранний'
+   ru: non-lemma 'позже' expanded as COMP of 'поздний'
+   ru: non-lemma 'меньше' expanded as COMP of 'маленький'
+   ru: non-lemma 'быстрее' expanded as COMP of 'быстрый'
+   ru: non-lemma 'хуже' expanded as COMP of 'плохой'
+   ru: kept literal: 'в-общем'
+   ru: kept literal: 'хотя-бы'
+   ru: non-lemma 'стоит' expanded as VERB of 'стоить'
+   ru: non-lemma 'дольше' expanded as COMP of 'долгий'
+   ru: non-lemma 'нестабильно' expanded as ADJS of 'нестабильный'
+   ru: kept literal: 'рандомно'
+   ru: kept literal: 'потому-то'
+   ru: non-lemma 'доброго' expanded as ADJF of 'добрый'
+   ru: predicted paradigm for 'мониторить' (INFN,impf,tran)
+   ru: non-lemma 'достичь' expanded as INFN of 'достигнуть'
+   ru: predicted paradigm for 'эскалировать' (INFN,perf,tran)
+   ru: predicted paradigm for 'логировать' (INFN,perf,tran)
+   ru: predicted paradigm for 'логирование' (NOUN,inan,neut,Sgtm sing,nomn)
+   ru: non-lemma 'переменная' expanded as ADJF of 'переменный'
+   ru: predicted paradigm for 'токен' (NOUN,inan,masc sing,nomn)
+   ru: predicted paradigm for 'тестировщик' (NOUN,anim,masc sing,nomn)
+   ru: non-lemma 'трудозатраты' expanded as NOUN of 'трудозатрата'
+   ru: predicted paradigm for 'вайфай' (NOUN,inan,masc sing,nomn)
+   ru: predicted paradigm for 'учётка' (NOUN,inan,femn sing,nomn)
+   ru: predicted paradigm for 'кэшбэк' (NOUN,inan,masc sing,nomn)
+   ru: predicted paradigm for 'кешбэк' (NOUN,inan,masc sing,nomn)
+   ru: predicted paradigm for 'финмониторинг' (NOUN,inan,masc sing,nomn)
+   ru: non-lemma 'средства' expanded as NOUN of 'средство'
+   ru: non-lemma 'деньги' expanded as NOUN of 'деньга'
+   ru: non-lemma 'займ' expanded as NOUN of 'заём'
+   ru: non-lemma 'реквизиты' expanded as NOUN of 'реквизит'
+   ru: predicted paradigm for 'эквайринг' (NOUN,inan,masc sing,nomn)
+   ru: predicted paradigm for 'чарджбэк' (NOUN,inan,masc sing,nomn)
+   ru: predicted paradigm for 'чарджбек' (NOUN,anim,masc sing,nomn)
+   ru: non-lemma 'проценты' expanded as NOUN of 'процент'
+   ru: predicted paradigm for 'перевыпуск' (NOUN,inan,masc sing,nomn)
+   ru: predicted paradigm for 'пин-код' (NOUN,inan,masc sing,nomn)
+   ru: predicted paradigm for 'сим-карта' (NOUN,inan,femn sing,nomn)
+   ru: predicted paradigm for 'промокод' (NOUN,inan,masc sing,nomn)
+   ru: non-lemma 'наложенный' expanded as PRTF of 'наложить'
+   ru: predicted paradigm for 'самовывоз' (NOUN,inan,masc sing,nomn)
+   ru: predicted paradigm for 'почтомат' (NOUN,inan,masc sing,nomn)
+   ru: predicted paradigm for 'валидный' (ADJF masc,sing,nomn)
+   ru: predicted paradigm for 'невалидный' (ADJF masc,sing,nomn)
+   ru: non-lemma 'заблокированный' expanded as PRTF of 'заблокировать'
+   ru: non-lemma 'изменённый' expanded as PRTF of 'изменить'
+   ru: non-lemma 'обновлённый' expanded as PRTF of 'обновить'
+   ru: non-lemma 'сохранённый' expanded as PRTF of 'сохранить'
+   ru: non-lemma 'подтверждённый' expanded as PRTF of 'подтвердить'
+   ru: non-lemma 'отменённый' expanded as PRTF of 'отменить'
+   ru: non-lemma 'выполненный' expanded as PRTF of 'выполнить'
+   ru: non-lemma 'завершённый' expanded as PRTF of 'завершить'
+   ru: non-lemma 'обработанный' expanded as PRTF of 'обработать'
+   ru: non-lemma 'отправленный' expanded as PRTF of 'отправить'
+   ru: non-lemma 'полученный' expanded as PRTF of 'получить'
+   ru: non-lemma 'доставленный' expanded as PRTF of 'доставить'
+   ru: non-lemma 'оплаченный' expanded as PRTF of 'оплатить'
+   ru: non-lemma 'возвращённый' expanded as PRTF of 'возвратить'
+   ru: non-lemma 'подключённый' expanded as PRTF of 'подключить'
+   ru: non-lemma 'отключённый' expanded as PRTF of 'отключить'
+   ru: non-lemma 'настроенный' expanded as PRTF of 'настроить'
+   ru: non-lemma 'выключенный' expanded as PRTF of 'выключить'
+   ru: non-lemma 'включённый' expanded as PRTF of 'включить'
+   ru: non-lemma 'найденный' expanded as PRTF of 'найти'
+   ru: non-lemma 'созданный' expanded as PRTF of 'создать'
+   ru: non-lemma 'добавленный' expanded as PRTF of 'добавить'
+   ru: non-lemma 'просроченный' expanded as PRTF of 'просрочить'
+   ru: non-lemma 'ожидаемый' expanded as PRTF of 'ожидать'
+   ru: non-lemma 'лучший' expanded as ADJF of 'хороший'
+   ru: non-lemma 'худший' expanded as ADJF of 'плохой'
+   ru: non-lemma 'отсутствующий' expanded as PRTF of 'отсутствовать'
+
+predicted-only name tags ignored (forms unknown to both dictionaries): 1129
+
+== removed by credential (24 lower-case shown) ==
+access cisco computer daemon hello internet nagios nobody operator operators password passwords private public secret spring support test testing tests ubuntu vagrant whatever zabbix
+
+== removed by digits (8 lower-case shown) ==
+e2e ec2 k8s l1 l2 l3 mp4 s3
+
+== removed by en_given_name (6 lower-case shown) ==
+aren grant hung lane major numbers
+
+== removed by en_surname (82 lower-case shown) ==
+price:76 long:86 fields:201 banks:215 fuller:234 day:245 page:318 bridges:496 short:550 small:556 marks:647 sellers:689 weeks:711 branch:718 key:796 cash:947 good:951 head:962 elder:1005 minor:1014 heard:1140 field:1165 billings:1317 keys:1333 post:1481 story:1494 street:1513 link:1605 hooks:1663 block:1756 means:1923 carrier:1952 read:1957 call:1974 pool:1990 strange:2095 merchant:2147 blank:2160 scales:2253 hook:2285 high:2286 cloud:2306 helm:2326 main:2342 shell:2399 harder:2720 march:2938 shorter:2947 majors:2959 edge:3010 bills:3032 new:3047 card:3129 slack:3139 close:3191 cable:3200 counts:3265 fine:3297 reis:3304 jaeger:3326 low:3338 large:3444 stack:3474 stock:3493 true:3521 register:3537 see:3554 sessions:3626 mount:3701 button:3725 vue:3746 speed:4015 packer:4065 held:4153 olds:4356 leak:4391 word:4459 null:4509 apple:4537 lock:4930 friday:4970 blanks:4978
+
+== removed by handle (2 lower-case shown) ==
+fire night
+
+== removed by hex_looking (7 lower-case shown) ==
+add added bad bcc dba fee feed
+
+== removed by manual_name (14 lower-case shown) ==
+babel bill django fedora jan jenkins juniper loki mark min miro nan swift visa
+
+== removed by not_a_single_token (11 lower-case shown) ==
+fee'd o.k.'d o.k.'ing o.k.'s off set off sets off setted off setting ok'd ok'ing ok's
+
+== removed by pymorphy_name_tag (430 lower-case shown) ==
+август августа августам августами августах августе августов августом августу августы агам аги аго агой агою азі актам ані ат баги бажай бажала бажаю бажаєм базі бали бачило бек бека беке беком беку бекі бере беру борг боргові боргом боргу бренда бренди бренду бренді будний будним буднім була вага ваги вагою вагу вазі великим великими великих великого великому верну висим вон выше вік вікам віками віках віки віку віці глюк глюка глюком глюку головне головні городов гірш гірша гіршу гірші дай дали далі дан дана данной данною дано даны дані даси даю дейли дейлі делано денні деяка деяку дивна дивне дивною дивну довга довгий довгим довгого довгому довгою довгої довгу довгій довгім долга долгов долгу ел ела ели зайва зайвою зайвої зайву зайвій захожу иду инн кас каса касам касами касах каси касу касі кейсі кеш кеша кешеві кешем кешу кеші ким кола колам колами колах коли колл колла коллам коллами коллах колле коллом коллу колу колі коротка короткий коротким короткими коротких короткого короткому короткою короткої коротку короткі короткій короткім короче котра котре котрою котру кошик кошика кошикові кошиком кошику кп краш краша краше крашем крашу куда кім лаг лист листа листе листом листопад листопада листопадові листопадом листопаду листопаді листу логинов логін логінові логіном логіну логіні любой люта лютий лютим лютими лютих лютого лютому лютою лютої люту люті лютій лютім лінку мае май майте мала малая мале малее малей мали малий малим малими малих малого малому малою малої малу малі малій малім малії март марта мартам мартами мартах марте марту марты маю мая має меню методи мите митей мить митям митями митях миті мишка мишко мишку надала найди найду нехай ником ноді ноле нужна нужного нужному нужною ніколи обі ооо панове панові пене пені пита пойди пойду пол пола полам полами полах поле полей полем полов полом полу полы полю поля полям полями полях полі полів понеділка понеділкові понеділком понеділку порту посад посада посадам посадами посадах посаду постав потоков прийма прийми прийму проди проді піти ради решат робе середа середи середою середу середі симка симко симку сорока стан стана станові станом стану стані стар стара старе старом стару старі суббота субботою субботу сум сумам сумами сумах сьома сьомою сьому сьомі тая тестова тестове тестовом тестову тим тобі том тому тутов тую тім фот фота фотом фоту фоті фікс фіксу фіксі хмара хмари хмаро хмарою хмару хмарі че червень чита чудова чудове чудову чую швидка швидкий швидким швидкими швидких швидкого швидкому швидкою швидкої швидку швидкі швидкій швидкім ширин ширина ширинам ширинами ширинах ширине ширину ширины шкода шкоди шкодою шкоду шкоді шляхові яким якими якові яків ятим ящик ящика ящиком ящику іди іду
+
+== removed by single_letter (4 lower-case shown) ==
+е т ч №
+
+== removed by two_letter_not_whitelisted (7 lower-case shown) ==
+аг вв ев ем ея ли эт
+
+== predicted-name ignored (sample of 150) ==
+естімейтів валидное логуватиметеся деплоєм эскалированы фиксимую фіксім сервак конфигах дебага эквайринге апішках сим-карт тікетах админку фиксей мерджей лаганное дебажимы пине-коде бекап апрувеві апрувни єкте алертами серваками крашеві тайм-аутеві багеві язуєшся лагаемая учётке эскалировать лагатимем ребута лаганною кэшбэк фронтенда мониторенную апруве стейджем дебажимой коммитимой мітингем деплоїтимеш продебажи ютери язався коммитленное невалідною мержлено ютера яжися скрин бекапу чарджбек логированном смержленной спринтем инстансей ретраї інстансеві сбилдлен глючлены фидбек язалася дебажленное збілди язувалося ролбеку эндпоинте багей фікситимем билду нодой скрина инстанс змержили ютері лагали алерту комітило єктам інстансах лагати смержленном язковими пушлены рестартеві фронтем мержам адмінку серваки язкове ескалюватиме язувалась коміті тестировщиков білдами чарджбекам ретрая комітим яжешся спринтеві чарджбеку рестартнімо ребутам админках ятьома єктами прода фронтеві апішками лаганном кешбэках їздами коллей даунтайму їздів бекапах викатуватимеш глючленная апдейтнімо фиксленном апдейтеві мержленная логувала мержа дебажленною коммитим пушімо мониторено викатуватимем змержено запушлена змержила мержено мониторённой фикся пофиксим эскалируемая холдей деплоенной апруви пайплайнам серверами-додатками пушлено стейджі коммитите логуваюся
+
+== all 2-letter candidates ==
+am an as at ba be by cc cd ci db do fl fw fx gb go he hi hr id if in io ip is it js kb l1 l2 l3 ll mb me mr ms my nb no of ok on or os pm po pr ps qa qr rd re s3 sd so st tb to ts ui up us ux ve vs we аг аж ат ах бд би бо бы вв ви во вы гб гг да де дн до ев ее ей ел ем ех ею ея её же за зо зі из им ип их кб кв км ко кп ли мб ми мс мы на не ни но ну ні об од ой ок он ос от оф ох пз пк пл по см со та тб те тз ти то ту ты ті уж ул хв це цю ця ці че чи чо чп чё шо шт ща ще що эт як із ім їй їм їх її
+
+sample: перевіряєте Разным коректного изменённому Перенаправьте іншою Зарегистрировавши відправляю Розглядаймо Принятою Гарантію Фільтри отлаживаемого Елементу слышь укажут Карткам закончи отфильтровали получениями totalled надішлють перезагружаемые тижням Інструкціями Перезавантажуватиму зовнішньою Відправляй Стосуєтесь блокируя

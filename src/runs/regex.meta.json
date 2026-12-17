@@ -1,0 +1,35 @@
+{
+ "name": "regex",
+ "pipeline": "pipelines/regex_only",
+ "regex": "v1_rules",
+ "config": {
+  "scores": {
+   "hard": 1.0,
+   "soft": 0.5
+  }
+ },
+ "target_loss": null,
+ "notes": [
+  "Regex alone, for reference: how much each model adds on top of it."
+ ],
+ "splits": {
+  "dev": {
+   "started": "2026-12-09T13:49:16",
+   "tickets": 732,
+   "finished": "2026-12-09T13:49:19",
+   "ok": 732,
+   "failed": 0,
+   "not_run": 0,
+   "counters": {}
+  },
+  "test": {
+   "started": "2026-12-10T19:46:15",
+   "tickets": 1705,
+   "finished": "2026-12-10T19:46:21",
+   "ok": 1705,
+   "failed": 0,
+   "not_run": 0,
+   "counters": {}
+  }
+ }
+}
