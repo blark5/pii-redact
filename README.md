@@ -26,8 +26,8 @@ Held-out **test split** (**1,705 tickets**, **28,487 PII spans** across 11 types
 - **Why strict vs. relaxed diverges:** Jev scores each distinct word independently, so it hides ≥50% of **100%** of addresses (97.3% of address characters), but leaves a short fragment exposed in ~15% of addresses (85.1% strict vs. 99.8% for `pii-tracer`). Conversely, Jev beats `pii-tracer` on `DATE_OF_BIRTH` (98.5% vs. 95.7%), `ORGANISATION_ID` (99.7% vs. 97.2%), `ONLINE_ID` (99.9% vs. 97.5%), and names inside code/branch identifiers (98.0% vs. 91.3%).
 - **Regex is a weak standalone baseline (57.0% macro)** and adds no measurable gain on top of Jev (`jev+regex` vs. `jev`: −0.05 pp, n.s.).
 
+👉 **Interactive report (live in browser):** [Open interactive ticket-diff viewer](https://blark5.github.io/pii-redact/src/benchmark/performance.html) *(or open [`src/benchmark/performance.html`](src/benchmark/performance.html) locally)*  
 👉 **Full Markdown report** (per-type tables, hard slices, decoy analysis, ablations): [`RESULTS.md`](RESULTS.md)  
-👉 **Interactive ticket-diff viewer** (single offline HTML file, 7 MB — download and open locally): [`src/benchmark/performance.html`](src/benchmark/performance.html)  
 Raw tables: [`comparison.test.md`](src/benchmark/results/comparison.test.md) · [`comparison.dev.md`](src/benchmark/results/comparison.dev.md)
 
 ---
@@ -83,7 +83,7 @@ src/
     evaluate.py                   Per-run evaluation, dev cutoff selection, plots & reports
     compare.py                    Paired cross-system comparison tables & chart
     performance.py                Builds performance.html (offline interactive ticket viewer)
-    performance.html              Pre-built offline interactive viewer (download & open)
+    performance.html              Pre-built interactive viewer (live on GitHub Pages)
     results/                      Saved dev & test reports, metrics JSON, and PNG plots
   lib/                          Resumable run writer, regex loader, string-to-span alignment
   regex/v1_rules/               Checksum-validated regex ruleset

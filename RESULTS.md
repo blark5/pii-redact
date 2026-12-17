@@ -132,7 +132,7 @@ All detailed per-run tables, threshold sweeps, decoy breakdowns, calibration sta
 - **`jev+regex`:** [test report](src/benchmark/results/jev+regex/test/report.md) ([curve](src/benchmark/results/jev+regex/test/curve.png), [by type](src/benchmark/results/jev+regex/test/recall_by_type.png)) | [dev report](src/benchmark/results/jev+regex/dev/report.md)
 - **`regex`:** [test report](src/benchmark/results/regex/test/report.md) ([curve](src/benchmark/results/regex/test/curve.png), [by type](src/benchmark/results/regex/test/recall_by_type.png)) | [dev report](src/benchmark/results/regex/dev/report.md)
 - **Jev ablation log:** [`src/pipelines/jev/experiments/results.txt`](src/pipelines/jev/experiments/results.txt)
-- **Interactive offline viewer:** [`src/benchmark/performance.html`](src/benchmark/performance.html) (download and open locally to inspect per-ticket redactions and curves)
+- **Interactive viewer:** [Live on GitHub Pages](https://blark5.github.io/pii-redact/src/benchmark/performance.html) (source file: [`src/benchmark/performance.html`](src/benchmark/performance.html))
 
 ---
 
